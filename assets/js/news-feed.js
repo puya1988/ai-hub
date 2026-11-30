@@ -2,13 +2,13 @@
    AI HUB · 自动更新数据（RSS 抓取产物）
    --------------------------------------------------------------------------
    ⚠ 本文件由 scripts/fetch_news.py 自动生成，请勿手工编辑。
-   抓取时间：2026-11-29 03:27
+   抓取时间：2026-11-30 03:55
    成功源：10 个    失败源：0 个    条目：36 条
    重新生成：python3 scripts/fetch_news.py
    ========================================================================== */
 
 window.AI_FEED = {
-    "updated": "2026-11-29 03:27",
+    "updated": "2026-11-30 03:55",
     "generator": "scripts/fetch_news.py",
     "sources": [
       "量子位",
@@ -24,6 +24,254 @@ window.AI_FEED = {
     ],
     "failed": [],
     "items": [
+      {
+        "id": "r1537d07eb2",
+        "auto": true,
+        "featured": false,
+        "cat": "funding",
+        "date": "2026-11-30",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "别人家的公司！SK海力士员工人均全年奖金或近400万元；张朝阳：庆幸搜狐没做大模型，这个钱是烧不完的；百度12月10日将审议首次现金股息",
+        "summary": "要闻提示 1.SK海力士员工，人均全年奖金或近400万元 2.娃哈哈核心生产基地突发停工！多条生产线被曝暂停，半个月仍未恢复 3.张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的 4.品胜大规模召回近1.2万个充电宝：涉及6款产品，存在过热风险 5.百度董事会12月10日将审议首次现金股息，拟进一步提升股东回报 6.董明珠直播中爆粗口训斥员工！曾坦言骂员工并无恶意，是因为觉得他笨 7.韩…",
+        "tags": [
+          "论文",
+          "政策",
+          "融资",
+          "中文源"
+        ],
+        "readTime": 12,
+        "hot": 95,
+        "link": "https://www.leiphone.com/category/zaobao/Ktw1Gj8tlKXtux1e.html"
+      },
+      {
+        "id": "r92dd0d5037",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-11-30",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "“笑死，谷歌亲自教你怎么蒸馏 Gemini”",
+        "summary": "点击查看原文> “笑死，谷歌亲自教你怎么蒸馏 Gemini”",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.infoq.cn/article/fWwXzAiVBZ2l6vbb3CdR?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "rfbf8d92869",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-11-30",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "3年20倍，自动驾驶卡车开始收「复利」",
+        "summary": "原生货运物理AI 3年20倍，自动驾驶卡车开始收「复利」",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/11/513789.html"
+      },
+      {
+        "id": "r538e4188ef",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-11-30",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+        "summary": "点击查看原文> Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r1243d6c499",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-11-30",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "从微服务到智能体：分布式系统的下一次演进",
+        "summary": "点击查看原文> 从微服务到智能体：分布式系统的下一次演进",
+        "tags": [
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r2439a83da0",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-11-30",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+        "summary": "点击查看原文> 从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+        "tags": [
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/YUzfNZZD8CZQqfJAGBl6?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r278197bddb",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-11-30",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "海尔大暖通整合效应显现：1+1大于2",
+        "summary": "2025年，海尔大暖通正式完成整合，战略核心直指“协同做大，系统提效”。时至今日，这场整合的成果已经显现：整体体现出来的不是简单的1+1资源累加，而是产生了大于2的乘数效应。家用空调、商用空调、热泵、热水器、净水等各个产业均实现了逆势增长。这个大于2的效应，究竟是怎么出来的？ 从单打独斗到协同共享，重构内部效率模型 效应的第一层，来源于内部机制的彻底重塑。过去，各产业线如同单打独斗的独立兵团…",
+        "tags": [
+          "算力",
+          "中文源"
+        ],
+        "readTime": 6,
+        "hot": 90,
+        "link": "https://www.leiphone.com/category/industrynews/UxUmx7fcoEJ07i9D.html"
+      },
+      {
+        "id": "rfb92ef5b05",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-11-29",
+        "source": "少数派",
+        "lang": "zh",
+        "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+        "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+        "tags": [
+          "国产",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://sspai.com/post/119766"
+      },
+      {
+        "id": "rcbacb9e429",
+        "auto": true,
+        "featured": false,
+        "cat": "research",
+        "date": "2026-11-29",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+        "summary": "辍学并加入AI实验室 o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/11/513767.html"
+      },
+      {
+        "id": "ra5895ef203",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-11-29",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+        "summary": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+        "tags": [
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/11/513753.html"
+      },
+      {
+        "id": "re7a9fbfde4",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-11-29",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "腾讯AI赛马：WorkBuddy已立",
+        "summary": "腾讯AI赛马：WorkBuddy已立",
+        "tags": [
+          "国产",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/11/513721.html"
+      },
+      {
+        "id": "rdc2841ccae",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-11-29",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+        "summary": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/11/513695.html"
+      },
+      {
+        "id": "r92e02d508a",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-11-29",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "机器人也有“三折叠”了！明年量产进家庭",
+        "summary": "机器人也有“三折叠”了！明年量产进家庭",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/11/513654.html"
+      },
+      {
+        "id": "r3fcfd1e396",
+        "auto": true,
+        "featured": false,
+        "cat": "funding",
+        "date": "2026-11-29",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
+        "summary": "点击查看原文> 估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
+        "tags": [
+          "融资",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article"
+      },
       {
         "id": "r37be4d008a",
         "auto": true,
@@ -41,200 +289,6 @@ window.AI_FEED = {
         "readTime": 2,
         "hot": 90,
         "link": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r9e9ebb7548",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-11-29",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
-        "summary": "点击查看原文> 如何构建并实践生产级 SRE Agent？｜AICon北京",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r70263dc4a2",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-29",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
-        "summary": "点击查看原文> 微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "re07d16624f",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-11-28",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-        "summary": "这两天转投Gemini的有福了！ 谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://www.qbitai.com/2026/11/513555.html"
-      },
-      {
-        "id": "ra5ace3351d",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-11-28",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-        "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了 刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-        "tags": [
-          "开源",
-          "算力",
-          "国产",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://www.qbitai.com/2026/11/513535.html"
-      },
-      {
-        "id": "r6ce18eb050",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-11-28",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-        "summary": "为了证明黎曼猜想，他已经准备了十几年 用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://www.qbitai.com/2026/11/513463.html"
-      },
-      {
-        "id": "r8597bfb015",
-        "auto": true,
-        "featured": false,
-        "cat": "funding",
-        "date": "2026-11-28",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "200亿美元…史上最贵AI自媒体",
-        "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。 200亿美元…史上最贵AI自媒体",
-        "tags": [
-          "融资",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/11/513577.html"
-      },
-      {
-        "id": "r7ffa4e863d",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-28",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-        "summary": "这还只是热身 xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/11/513507.html"
-      },
-      {
-        "id": "rd8b3daf458",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-28",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "最新：黎曼猜想证明通过独立验证！",
-        "summary": "六种检查全通过 最新：黎曼猜想证明通过独立验证！",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/11/513484.html"
-      },
-      {
-        "id": "r55a5f9217d",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-28",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "十年：谷歌更新 SRE 著作，拥抱 AI 时代",
-        "summary": "点击查看原文> 十年：谷歌更新 SRE 著作，拥抱 AI 时代",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/vD2gdB9ER7QgjD0W5wds?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r63c015b5c4",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-11-28",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "华映资本董事总经理李岩已确认出席 AICon北京，分享AI 落地中值得持续积累的能力",
-        "summary": "点击查看原文> 华映资本董事总经理李岩已确认出席 AICon北京，分享AI 落地中值得持续积累的能力",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/SfAOlgtjHYikEQUKrRVT?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "re07717ee35",
-        "auto": true,
-        "featured": false,
-        "cat": "chip",
-        "date": "2026-11-28",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "Netflix将GPU可靠性视为分布式系统的问题",
-        "summary": "点击查看原文> Netflix将GPU可靠性视为分布式系统的问题",
-        "tags": [
-          "算力",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/PdhfyXFhNVWNK5055l2H?utm_source=rss&utm_medium=article"
       },
       {
         "id": "r0157d799a4",
@@ -296,26 +350,6 @@ window.AI_FEED = {
         "link": "https://www.leiphone.com/category/industrynews/iJ0tw7k1kHDs5zjT.html"
       },
       {
-        "id": "r2fd318d340",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-11-27",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "具微科技高交会双新品首秀，全栈方案破解工业机器人连续作业难题",
-        "summary": "11月26日，中国国际高新技术成果交易会（简称“高交会”）在深圳国际会展中心开幕。具微科技集中展示了具身智能在高危特种工业场景的全栈创新成果，并线下首展新一代工业特种作业移动底座 MOVENEW P3S ，首发模块化换装补能基站 MICBOT PANDORA，重构工业无人化作业的技术底座与落地路径，重塑高危特种工业领域的生产范式。 轮足复合移动底座，直面高危重载作业场景 开幕首日，具微科技展…",
-        "tags": [
-          "论文",
-          "算力",
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 10,
-        "hot": 88,
-        "link": "https://www.leiphone.com/category/robot/UTZbbw7CrHpZvIS7.html"
-      },
-      {
         "id": "r81769865f4",
         "auto": true,
         "featured": false,
@@ -336,26 +370,6 @@ window.AI_FEED = {
         "link": "https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html"
       },
       {
-        "id": "r67b03d9439",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-11-27",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "支付宝车载助手3.0发布，助力智能座舱打造下一代可靠可信生活服务",
-        "summary": "11月27日，广州车展期间，支付宝正式发布AI原生车载智能体（Agent）“支付宝车载助手3.0”，助力座舱服务从“对话智能”迈向“行动智能”。 依托车主意图体系、智能服务互联、APASS可信授权等核心能力，该产品打通了实时感知、主动服务到跨域协同、可信执行的全新链路，并将停车缴费、加油充电、高速通行、智能外卖及点单等高频服务真正接入座舱场景——实现“车内发起、车外交付，开口即办、开口即付”…",
-        "tags": [
-          "政策",
-          "Agent",
-          "多模态",
-          "中文源"
-        ],
-        "readTime": 9,
-        "hot": 86,
-        "link": "https://www.leiphone.com/category/industrynews/szJUnXEhChJQgJHZ.html"
-      },
-      {
         "id": "r632142ca98",
         "auto": true,
         "featured": false,
@@ -369,7 +383,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 84,
+        "hot": 78,
         "link": "https://huggingface.co/blog/video-trainium3"
       },
       {
@@ -387,7 +401,7 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 86,
+        "hot": 80,
         "link": "https://sspai.com/post/116773"
       },
       {
@@ -405,7 +419,7 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 86,
+        "hot": 80,
         "link": "https://sspai.com/post/119563"
       },
       {
@@ -422,44 +436,8 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 86,
-        "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-      },
-      {
-        "id": "r816052a4d3",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-26",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-        "summary": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
-      },
-      {
-        "id": "r7022a37d1c",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-11-26",
-        "source": "少数派",
-        "lang": "zh",
-        "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
-        "summary": "阿里千问 Go 开放免费代打电话服务、Sand.ai 发布视频生成模型 MAGI-2 等。查看全文",
-        "tags": [
-          "多模态",
-          "国产",
-          "中文源"
-        ],
-        "readTime": 2,
         "hot": 80,
-        "link": "https://sspai.com/post/119560"
+        "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
       },
       {
         "id": "r4596ead874",
@@ -477,6 +455,23 @@ window.AI_FEED = {
         "readTime": 2,
         "hot": 78,
         "link": "https://sspai.com/post/117510"
+      },
+      {
+        "id": "r816052a4d3",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-11-26",
+        "source": "Hugging Face",
+        "lang": "en",
+        "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+        "summary": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 78,
+        "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
       },
       {
         "id": "r90f1ca6b1f",
