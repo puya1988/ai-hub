@@ -2,13 +2,13 @@
    AI HUB · 自动更新数据（RSS 抓取产物）
    --------------------------------------------------------------------------
    ⚠ 本文件由 scripts/fetch_news.py 自动生成，请勿手工编辑。
-   抓取时间：2026-11-30 03:55
+   抓取时间：2026-12-01 11:27
    成功源：10 个    失败源：0 个    条目：36 条
    重新生成：python3 scripts/fetch_news.py
    ========================================================================== */
 
 window.AI_FEED = {
-    "updated": "2026-11-30 03:55",
+    "updated": "2026-12-01 11:27",
     "generator": "scripts/fetch_news.py",
     "sources": [
       "量子位",
@@ -25,644 +25,650 @@ window.AI_FEED = {
     "failed": [],
     "items": [
       {
-        "id": "r1537d07eb2",
+        "id": "r5900746e2b",
         "auto": true,
         "featured": false,
-        "cat": "funding",
-        "date": "2026-11-30",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "别人家的公司！SK海力士员工人均全年奖金或近400万元；张朝阳：庆幸搜狐没做大模型，这个钱是烧不完的；百度12月10日将审议首次现金股息",
-        "summary": "要闻提示 1.SK海力士员工，人均全年奖金或近400万元 2.娃哈哈核心生产基地突发停工！多条生产线被曝暂停，半个月仍未恢复 3.张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的 4.品胜大规模召回近1.2万个充电宝：涉及6款产品，存在过热风险 5.百度董事会12月10日将审议首次现金股息，拟进一步提升股东回报 6.董明珠直播中爆粗口训斥员工！曾坦言骂员工并无恶意，是因为觉得他笨 7.韩…",
+        "cat": "model",
+        "date": "2026-12-01",
+        "source": "arXiv cs.AI",
+        "lang": "en",
+        "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+        "summary": "arXiv:2611.35158v1 Announce Type: new \nAbstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families…",
         "tags": [
           "论文",
-          "政策",
-          "融资",
-          "中文源"
+          "英文源"
         ],
-        "readTime": 12,
+        "readTime": 2,
         "hot": 95,
-        "link": "https://www.leiphone.com/category/zaobao/Ktw1Gj8tlKXtux1e.html"
+        "link": "https://arxiv.org/abs/2611.35158"
       },
       {
-        "id": "r92dd0d5037",
+        "id": "r7b62af29a4",
         "auto": true,
         "featured": false,
         "cat": "model",
-        "date": "2026-11-30",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "“笑死，谷歌亲自教你怎么蒸馏 Gemini”",
-        "summary": "点击查看原文> “笑死，谷歌亲自教你怎么蒸馏 Gemini”",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://www.infoq.cn/article/fWwXzAiVBZ2l6vbb3CdR?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "rfbf8d92869",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "source": "量子位",
         "lang": "zh",
-        "title": "3年20倍，自动驾驶卡车开始收「复利」",
-        "summary": "原生货运物理AI 3年20倍，自动驾驶卡车开始收「复利」",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/11/513789.html"
-      },
-      {
-        "id": "r538e4188ef",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-11-30",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
-        "summary": "点击查看原文> Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r1243d6c499",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-30",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "从微服务到智能体：分布式系统的下一次演进",
-        "summary": "点击查看原文> 从微服务到智能体：分布式系统的下一次演进",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r2439a83da0",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-11-30",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
-        "summary": "点击查看原文> 从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/YUzfNZZD8CZQqfJAGBl6?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r278197bddb",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-11-30",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "海尔大暖通整合效应显现：1+1大于2",
-        "summary": "2025年，海尔大暖通正式完成整合，战略核心直指“协同做大，系统提效”。时至今日，这场整合的成果已经显现：整体体现出来的不是简单的1+1资源累加，而是产生了大于2的乘数效应。家用空调、商用空调、热泵、热水器、净水等各个产业均实现了逆势增长。这个大于2的效应，究竟是怎么出来的？ 从单打独斗到协同共享，重构内部效率模型 效应的第一层，来源于内部机制的彻底重塑。过去，各产业线如同单打独斗的独立兵团…",
-        "tags": [
-          "算力",
-          "中文源"
-        ],
-        "readTime": 6,
-        "hot": 90,
-        "link": "https://www.leiphone.com/category/industrynews/UxUmx7fcoEJ07i9D.html"
-      },
-      {
-        "id": "rfb92ef5b05",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-11-29",
-        "source": "少数派",
-        "lang": "zh",
-        "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
-        "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
-        "tags": [
-          "国产",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://sspai.com/post/119766"
-      },
-      {
-        "id": "rcbacb9e429",
-        "auto": true,
-        "featured": false,
-        "cat": "research",
-        "date": "2026-11-29",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-        "summary": "辍学并加入AI实验室 o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/11/513767.html"
-      },
-      {
-        "id": "ra5895ef203",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-29",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-        "summary": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/11/513753.html"
-      },
-      {
-        "id": "re7a9fbfde4",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-29",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "腾讯AI赛马：WorkBuddy已立",
-        "summary": "腾讯AI赛马：WorkBuddy已立",
-        "tags": [
-          "国产",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/11/513721.html"
-      },
-      {
-        "id": "rdc2841ccae",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-29",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-        "summary": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/11/513695.html"
-      },
-      {
-        "id": "r92e02d508a",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-29",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "机器人也有“三折叠”了！明年量产进家庭",
-        "summary": "机器人也有“三折叠”了！明年量产进家庭",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/11/513654.html"
-      },
-      {
-        "id": "r3fcfd1e396",
-        "auto": true,
-        "featured": false,
-        "cat": "funding",
-        "date": "2026-11-29",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
-        "summary": "点击查看原文> 估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
-        "tags": [
-          "融资",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r37be4d008a",
-        "auto": true,
-        "featured": false,
-        "cat": "research",
-        "date": "2026-11-29",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
-        "summary": "点击查看原文> Datadog 将生产环境实验能力引入 AI 智能体可观测性",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r0157d799a4",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-11-28",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程",
-        "summary": "一个AI应用从想法到落地，往往要跨过不少门槛：从开发环境搭建、数据预处理，到模型训练微调、推理部署上线，每一步都离不开算力的支撑，也需要计算资源、运行环境、数据存储和任务调度的协同配合。 但对很多企业和开发者来说，这些环节往往分散在不同的平台和系统中：开发环境需要反复配置，数据需要在集群之间迁移，训练任务需要协调资源，模型上线后还要重新部署和管理。研发与运维的时间，常常消耗在环境对齐、资源协…",
+        "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+        "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改 把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
         "tags": [
           "开源",
-          "算力",
+          "论文",
           "国产",
           "中文源"
         ],
-        "readTime": 10,
-        "hot": 90,
-        "link": "https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html"
+        "readTime": 2,
+        "hot": 94,
+        "link": "https://www.qbitai.com/2026/12/514133.html"
       },
       {
-        "id": "rf49be52180",
+        "id": "r965d27c69a",
         "auto": true,
         "featured": false,
-        "cat": "funding",
-        "date": "2026-11-27",
+        "cat": "apply",
+        "date": "2026-12-01",
         "source": "雷锋网",
         "lang": "zh",
-        "title": "独家丨自研微水洗澡机，「润泽智造」拿下数百万元天使轮融资",
-        "summary": "雷峰网·鲸犀独家报道，微水清洁技术研发商「润泽智造」近期完成数百万元人民币天使轮融资，由一家市场化投资机构领投，金隼投资担任独家财务顾问。 润泽智造成立于 2025 年，旗下品牌“羽鸣 eoomii”主打的产品是一款便携式微水洗澡机。 据鲸犀了解，这款产品仅重约 4.9 千克，将清洗与烘干整合为一套“微水洗干一体”的自动化流程，聚焦于缺水环境下的个人清洁日用场景。 也就是说，洗澡过程中的清洁…",
+        "title": "少年AI终端：在儿童手表和智能手机间劈开全新赛道",
+        "summary": "《扩大消费“十五五”规划》明确将智能穿戴列入扩大数字产品消费、增加新一代智能终端有效供给的重点领域。IDC数据显示，国内一季度穿戴设备出货1814万台，其中，儿童手表出货量442万台，同比上涨22.4%。市场开始对青少年等人群做精细化、场景化设计。 （豆小宝智能科技创始人 王炜） 近日，全球化智能可穿戴设备品牌“豆小宝”（全称：广东横琴豆小宝智能科技有限公司）发布了其自主研发的首款Pocke…",
         "tags": [
           "融资",
           "Agent",
           "中文源"
         ],
-        "readTime": 4,
-        "hot": 88,
-        "link": "https://www.leiphone.com/category/weiwu/TThdKrM8psZJIudr.html"
+        "readTime": 11,
+        "hot": 94,
+        "link": "https://www.leiphone.com/category/industrynews/Khyc7evyhxY4fdqn.html"
       },
       {
-        "id": "r02d44d1249",
+        "id": "r346f290106",
         "auto": true,
         "featured": false,
         "cat": "model",
-        "date": "2026-11-27",
-        "source": "雷锋网",
+        "date": "2026-12-01",
+        "source": "量子位",
         "lang": "zh",
-        "title": "美团2026年三季报：营收1156亿元，AI经营工作台“妙手”已服务200万商家",
-        "summary": "11月27日，美团（股票代码：3690.HK）发布2026年第三季度业绩报告。三季度，美团实现收入1156亿元，同比增长21.6%，净利润同比由负转正。 随着外卖行业趋于理性，叠加三季度暑期旺季效应，公司各项业务经营质量进一步提升，核心本地商业和新业务均保持稳健增长。 本季度，美团积极推动骑手职业伤害保障、养老保险补贴落地全国，进一步完善骑手大病关怀计划。此外，公司持续深化食品安全治理，让严…",
+        "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+        "summary": "用更少的Token，兑现更强的智能。 阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.qbitai.com/2026/12/514193.html"
+      },
+      {
+        "id": "r754d1a23b9",
+        "auto": true,
+        "featured": false,
+        "cat": "opensrc",
+        "date": "2026-12-01",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+        "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划 GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
         "tags": [
           "开源",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.qbitai.com/2026/12/514127.html"
+      },
+      {
+        "id": "r851607152d",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-01",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+        "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题 密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+        "tags": [
+          "论文",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.qbitai.com/2026/12/514115.html"
+      },
+      {
+        "id": "r5d55a5822b",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-01",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
+        "summary": "点击查看原文> AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
+        "tags": [
           "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r104468ec0f",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-01",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "阶跃发布新一代旗舰模型 Step 5！采用稀疏MoE架构，总参约600B",
+        "summary": "点击查看原文> 阶跃发布新一代旗舰模型 Step 5！采用稀疏MoE架构，总参约600B",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.infoq.cn/article/hL8iKSwtz4mQ1Vjf3T5W?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r7dad8738f2",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-01",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "字节跳动发布音频创作模型Seed Audio 1.5",
+        "summary": "11 月 30 日，字节跳动发布新一代音频创作模型 Seed Audio 1.5。面向专业级创作场景，Seed Audio 1.5 新增视频参考和音频分轨能力，并将单次生成时长从 2 分钟提升至 6 分钟，还支持 30 个语种的视频翻配。 Seed Audio 1.5 可基于自然语言提示词、参考音频、参考视频等多种输入，生成包含角色对白、情绪表达、环境音、配乐的完整音频内容，覆盖影视制作、有…",
+        "tags": [
           "多模态",
+          "国产",
           "中文源"
         ],
-        "readTime": 6,
-        "hot": 88,
-        "link": "https://www.leiphone.com/category/industrynews/iJ0tw7k1kHDs5zjT.html"
+        "readTime": 5,
+        "hot": 92,
+        "link": "https://www.leiphone.com/category/industrynews/Xz3Mj9s06wsmwweM.html"
       },
       {
-        "id": "r81769865f4",
+        "id": "r51dcdf5393",
         "auto": true,
         "featured": false,
-        "cat": "chip",
-        "date": "2026-11-27",
+        "cat": "model",
+        "date": "2026-12-01",
         "source": "雷锋网",
         "lang": "zh",
-        "title": "独家丨瞄准 AI 算力天花板，「闪科光联」完成数千万融资",
-        "summary": "“AI算力的成本中心正在从‘计算’转向‘连接’。” 雷峰网·鲸犀独家获悉，MicroLED 高速光互连芯片与光引擎研发商「闪科光联」近日完成数千万元人民币天使轮融资。 种子轮由励石创投独家投资，天使轮由商汤国香、长石资本、厚雪资本联合领投，险峰长青（K2）、磐霖资本、小苗朗程、柯熙创投等多家产业基金共同跟投。 鲸犀进一步获悉，闪科光联成立于 2026 年 9 月，创始人周秋桂博士毕业于美国弗…",
+        "title": "TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管",
+        "summary": "11 月 30 日，字节跳动旗下 AI 开发工具 TRAE 内置个人开发助理 “TRAE 宝”升级为 2.0 版本。新版本将任务执行从本地电脑扩展到云端，用户可以在手机上交办任务、查看产物并继续沟通，交给云端电脑执行的任务，在本地电脑关机后仍可继续运行。 目前，TRAE宝 2.0 版本正在灰度中，11 月 30 日 0 点至 12 月 2 日 0 点，会员可限时免费体验开发小助理 TRAE…",
         "tags": [
-          "融资",
-          "算力",
+          "Agent",
           "国产",
           "中文源"
         ],
         "readTime": 3,
-        "hot": 86,
-        "link": "https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html"
+        "hot": 92,
+        "link": "https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html"
       },
       {
-        "id": "r632142ca98",
+        "id": "r1bc3bd168d",
         "auto": true,
         "featured": false,
-        "cat": "industry",
-        "date": "2026-11-27",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-        "summary": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 78,
-        "link": "https://huggingface.co/blog/video-trainium3"
-      },
-      {
-        "id": "r17d3b781fe",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-11-26",
-        "source": "少数派",
+        "cat": "apply",
+        "date": "2026-12-01",
+        "source": "雷锋网",
         "lang": "zh",
-        "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
-        "summary": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。查看全文",
+        "title": "未来5年计划投入100亿元，OBSBOT寻影加码影像自动化",
+        "summary": "11月25日，智能影像品牌 OBSBOT 寻影举行十周年媒体见面会。围绕“让影像成为每个人自由表达的语言”这一主题，创始人兼 CEO 刘博首次系统阐述影像自动化的技术演进路径与未来发展方向，并宣布计划在未来五年投入100亿元用于影像自动化。 现场，一场无需摄影师跟拍与导播手动切换画面的视频播客，直观展示了寻影在影像自动化上的阶段性成果。同日，寻影正式发布 Tail 2 先锋版、Tail Ai…",
         "tags": [
-          "开源",
+          "Agent",
           "中文源"
         ],
-        "readTime": 2,
-        "hot": 80,
-        "link": "https://sspai.com/post/116773"
+        "readTime": 9,
+        "hot": 92,
+        "link": "https://www.leiphone.com/category/industrynews/YJHcDHBOr1oK2GuY.html"
       },
       {
-        "id": "r50212c9ae4",
+        "id": "r8c2defaa52",
         "auto": true,
         "featured": false,
         "cat": "model",
-        "date": "2026-11-26",
-        "source": "少数派",
+        "date": "2026-12-01",
+        "source": "雷锋网",
         "lang": "zh",
-        "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
-        "summary": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。查看全文",
+        "title": "字节跳动语音合成模型Seed TTS 3.0发布",
+        "summary": "12 月 1 日，字节跳动新一代语音合成模型 Seed TTS 3.0 发布。模型在情绪控制、声音还原、多语种与方言支持三方面做了升级，可用于有声书、播客、影视配音，以及语音助手、智能客服、数字人等场景。目前，Seed TTS 3.0 API 通过火山引擎对外开放，同步接入即梦、剪映等应用。 在定价方面，Seed TTS 3.0 付费单价为 1.5 元 / 万计费字符，相比上一代 Seed…",
         "tags": [
-          "论文",
+          "多模态",
+          "国产",
           "中文源"
         ],
-        "readTime": 2,
-        "hot": 80,
-        "link": "https://sspai.com/post/119563"
+        "readTime": 4,
+        "hot": 92,
+        "link": "https://www.leiphone.com/category/industrynews/wXT4rwYJYNfy1zrZ.html"
       },
       {
-        "id": "r5c22242976",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-11-26",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-        "summary": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 80,
-        "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-      },
-      {
-        "id": "r4596ead874",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-26",
-        "source": "少数派",
-        "lang": "zh",
-        "title": "我用AI做了一张两千年的中国历史地图",
-        "summary": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。查看全文 我用AI做了一张两千年的中国历史地图",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 78,
-        "link": "https://sspai.com/post/117510"
-      },
-      {
-        "id": "r816052a4d3",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-26",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-        "summary": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 78,
-        "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
-      },
-      {
-        "id": "r90f1ca6b1f",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-26",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-        "summary": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-        "tags": [
-          "Agent",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 78,
-        "link": "https://huggingface.co/blog/training-swarms"
-      },
-      {
-        "id": "rdbaff2592f",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-25",
-        "source": "MIT Tech Review AI",
-        "lang": "en",
-        "title": "AI is straining America’s open records systems",
-        "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding electi…",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 78,
-        "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
-      },
-      {
-        "id": "r6d57101ee6",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-25",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "Where scientists draw the line on AI agents",
-        "summary": "Where scientists draw the line on AI agents",
-        "tags": [
-          "Agent",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 78,
-        "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
-      },
-      {
-        "id": "r09db24f168",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-25",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "An Indic Voice Agent with CUGA",
-        "summary": "An Indic Voice Agent with CUGA",
-        "tags": [
-          "Agent",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 78,
-        "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"
-      },
-      {
-        "id": "r94929ea07e",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-11-24",
-        "source": "Google AI Blog",
-        "lang": "en",
-        "title": "How Gemini is changing the game for Golden State's organization and fans.",
-        "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 80,
-        "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
-      },
-      {
-        "id": "r3976e4ab69",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-24",
-        "source": "Ars Technica",
-        "lang": "en",
-        "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-        "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-        "tags": [
-          "Agent",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 78,
-        "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
-      },
-      {
-        "id": "r3661cd274c",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-11-23",
-        "source": "Google AI Blog",
-        "lang": "en",
-        "title": "A more tailored Google Search that’s uniquely yours",
-        "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 78,
-        "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
-      },
-      {
-        "id": "r706b13000e",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-11-23",
-        "source": "MIT Tech Review AI",
-        "lang": "en",
-        "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibil…",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 78,
-        "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/"
-      },
-      {
-        "id": "r2cf822cfc2",
-        "auto": true,
-        "featured": false,
-        "cat": "funding",
-        "date": "2026-11-20",
-        "source": "MIT Tech Review AI",
-        "lang": "en",
-        "title": "The most misunderstood graph in AI just got a major update",
-        "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good a…",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 72,
-        "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/"
-      },
-      {
-        "id": "r36d6aadf23",
+        "id": "r04331d53e8",
         "auto": true,
         "featured": false,
         "cat": "research",
-        "date": "2026-11-20",
-        "source": "Ars Technica",
+        "date": "2026-12-01",
+        "source": "MIT Tech Review AI",
         "lang": "en",
-        "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-        "summary": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
+        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+        "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes a…",
         "tags": [
           "英文源"
         ],
         "readTime": 2,
-        "hot": 72,
-        "link": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
+        "hot": 92,
+        "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
       },
       {
-        "id": "rc64b7dc273",
+        "id": "r444e595b4d",
         "auto": true,
         "featured": false,
         "cat": "model",
-        "date": "2026-11-19",
-        "source": "Google AI Blog",
+        "date": "2026-12-01",
+        "source": "arXiv cs.AI",
         "lang": "en",
-        "title": "Introducing Tool Retrieval in the Gemini API",
-        "summary": "Gemini spark on a space background Introducing Tool Retrieval in the Gemini API",
+        "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+        "summary": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring tra…",
+        "tags": [
+          "论文",
+          "Agent",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://arxiv.org/abs/2611.35156"
+      },
+      {
+        "id": "r54adfb89f5",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-01",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+        "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查 自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/12/514239.html"
+      },
+      {
+        "id": "r84ee1e384f",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-01",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+        "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场 让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/12/514071.html"
+      },
+      {
+        "id": "rfcb1085a8b",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-01",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "AI 产品上线后，第一批用户从哪里来？",
+        "summary": "点击查看原文> AI 产品上线后，第一批用户从哪里来？",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r533166a1c3",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-01",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
+        "summary": "点击查看原文> 中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/gQQWDPeW6fLWds9YVzhx?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "rf90d5ee7ee",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-01",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
+        "summary": "点击查看原文> 对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
+        "tags": [
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/v7090quJBfSSgYkqXKNU?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r390917ba5d",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-01",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "用 AI 审合同，准确率达 91%，但Uber 却没有让 AI 取代律师",
+        "summary": "点击查看原文> 用 AI 审合同，准确率达 91%，但Uber 却没有让 AI 取代律师",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/jPEVgYp84FdlYz3kpuTX?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r6d42158df9",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-01",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "豆包工作独家接入即梦插件，上下文直接调用，视听创作全流程更顺畅",
+        "summary": "11月30日，豆包工作官宣独家接入“即梦插件”与“即梦短剧创作插件”。用户在豆包工作中处理文档、剧本及参考资料时，无需再将素材跨软件迁移，即可直接复用本地素材并结合对话上下文，调用即梦 Web 端的专业影视创作能力与即梦短剧工作室的成熟工作流，登录即梦团队版还支持积分共享与项目互通。 插件页面 “即梦插件”提供了可与豆包工作协同共创的专业画布，用户在对话框描述创作需求，即可调用即梦 Web…",
+        "tags": [
+          "Agent",
+          "多模态",
+          "中文源"
+        ],
+        "readTime": 4,
+        "hot": 90,
+        "link": "https://www.leiphone.com/category/industrynews/b3kSubkM8CAMahIS.html"
+      },
+      {
+        "id": "r304d6f898e",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-01",
+        "source": "少数派",
+        "lang": "zh",
+        "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
+        "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...查看全文",
+        "tags": [
+          "政策",
+          "算力",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://sspai.com/post/119840"
+      },
+      {
+        "id": "r1a8cd6c3cd",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-01",
+        "source": "arXiv cs.AI",
+        "lang": "en",
+        "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+        "summary": "arXiv:2611.35062v1 Announce Type: new \nAbstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop rel…",
+        "tags": [
+          "论文",
+          "Agent",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arxiv.org/abs/2611.35062"
+      },
+      {
+        "id": "r7eeaf67063",
+        "auto": true,
+        "featured": false,
+        "cat": "research",
+        "date": "2026-12-01",
+        "source": "arXiv cs.AI",
+        "lang": "en",
+        "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+        "summary": "arXiv:2611.35069v1 Announce Type: new \nAbstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched…",
+        "tags": [
+          "论文",
+          "算力",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arxiv.org/abs/2611.35069"
+      },
+      {
+        "id": "re1001d0e8c",
+        "auto": true,
+        "featured": false,
+        "cat": "research",
+        "date": "2026-12-01",
+        "source": "arXiv cs.AI",
+        "lang": "en",
+        "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+        "summary": "arXiv:2611.35150v1 Announce Type: new \nAbstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-de…",
+        "tags": [
+          "论文",
+          "政策",
+          "Agent",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arxiv.org/abs/2611.35150"
+      },
+      {
+        "id": "re197182520",
+        "auto": true,
+        "featured": false,
+        "cat": "research",
+        "date": "2026-12-01",
+        "source": "arXiv cs.AI",
+        "lang": "en",
+        "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
+        "summary": "arXiv:2611.35160v1 Announce Type: new \nAbstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real…",
+        "tags": [
+          "论文",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arxiv.org/abs/2611.35160"
+      },
+      {
+        "id": "ree55843876",
+        "auto": true,
+        "featured": false,
+        "cat": "funding",
+        "date": "2026-11-30",
+        "source": "MIT Tech Review AI",
+        "lang": "en",
+        "title": "Here’s what you need to know about AI’s potential threat to encryption",
+        "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A fron…",
         "tags": [
           "英文源"
         ],
         "readTime": 2,
-        "hot": 74,
-        "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+        "hot": 92,
+        "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+      },
+      {
+        "id": "r2e48a649d3",
+        "auto": true,
+        "featured": false,
+        "cat": "opensrc",
+        "date": "2026-11-30",
+        "source": "Hugging Face",
+        "lang": "en",
+        "title": "State of Open Source on Hugging Face: Fall 2026",
+        "summary": "State of Open Source on Hugging Face: Fall 2026",
+        "tags": [
+          "开源",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+      },
+      {
+        "id": "rb04d0953bc",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-11-30",
+        "source": "Google AI Blog",
+        "lang": "en",
+        "title": "How agents are reshaping software engineering",
+        "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+        "tags": [
+          "Agent",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+      },
+      {
+        "id": "r76d9dc0edd",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-11-30",
+        "source": "Google AI Blog",
+        "lang": "en",
+        "title": "We're rolling out a new model training control for Search Services History.",
+        "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+      },
+      {
+        "id": "re882e8d2e4",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-11-30",
+        "source": "MIT Tech Review AI",
+        "lang": "en",
+        "title": "AI has helped crack the No. 1 problem in math. What now?",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week,…",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+      },
+      {
+        "id": "r8d5bd7ce6d",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-11-30",
+        "source": "MIT Tech Review AI",
+        "lang": "en",
+        "title": "Greater Zurich: A frontier lab for physical AI",
+        "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet i…",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+      },
+      {
+        "id": "r779ff8e12c",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-11-30",
+        "source": "Hugging Face",
+        "lang": "en",
+        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "summary": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://huggingface.co/blog/allenai/olmicro"
+      },
+      {
+        "id": "r104ec65f15",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-11-30",
+        "source": "Hugging Face",
+        "lang": "en",
+        "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+      },
+      {
+        "id": "r80ca4086c5",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-11-30",
+        "source": "Hugging Face",
+        "lang": "en",
+        "title": "AutoFA: Towards Targeted AI Improvement",
+        "summary": "AutoFA: Towards Targeted AI Improvement",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://huggingface.co/blog/nvidia/autofa"
+      },
+      {
+        "id": "r9bce85794d",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-11-30",
+        "source": "Ars Technica",
+        "lang": "en",
+        "title": "Amazon takes another shot at productivity software, this time with AI agents",
+        "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+        "tags": [
+          "Agent",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
       }
     ]
   };
