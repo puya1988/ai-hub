@@ -2,13 +2,13 @@
    AI HUB · 自动更新数据（RSS 抓取产物）
    --------------------------------------------------------------------------
    ⚠ 本文件由 scripts/fetch_news.py 自动生成，请勿手工编辑。
-   抓取时间：2026-12-04 11:25
-   成功源：9 个    失败源：1 个    条目：36 条
+   抓取时间：2026-12-05 04:02
+   成功源：10 个    失败源：0 个    条目：36 条
    重新生成：python3 scripts/fetch_news.py
    ========================================================================== */
 
 window.AI_FEED = {
-    "updated": "2026-12-04 11:25",
+    "updated": "2026-12-05 04:02",
     "generator": "scripts/fetch_news.py",
     "sources": [
       "量子位",
@@ -19,15 +19,99 @@ window.AI_FEED = {
       "MIT Tech Review AI",
       "Hugging Face",
       "Ars Technica",
-      "arXiv cs.AI"
+      "arXiv cs.AI",
+      "arXiv cs.CL"
     ],
-    "failed": [
-      {
-        "name": "arXiv cs.CL",
-        "error": "HTTPError: HTTP Error 403: Forbidden"
-      }
-    ],
+    "failed": [],
     "items": [
+      {
+        "id": "r2a097339d8",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-05",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+        "summary": "点击查看原文> Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "ra8ed8da92f",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-05",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+        "summary": "点击查看原文> 再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "raf5954c6a5",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-05",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+        "summary": "点击查看原文> 连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r40014e5d72",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-05",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+        "summary": "点击查看原文> 电商广告模型的生成式演进与后训练实践｜AICon北京",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r75004d1ed8",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-04",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "AI Coding狂飙，离企业生产力还有多远？",
+        "summary": "“30多年前，谭浩强老师写了《C程序设计》，我打开DOS系统，从那个蓝色的工作界面开始了我的职业生涯。30多年过去，我做过软件行业，经历了多个时代的发展进化，一直走到今天——2026年，AI Coding真正爆发了。” 在12月2日阿里云“码上2027”大会上，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光谈到了AI Coding对软件行业带来的“质的变化”：AI Coding可突破人力7…",
+        "tags": [
+          "开源",
+          "算力",
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 11,
+        "hot": 95,
+        "link": "https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html"
+      },
       {
         "id": "r957a9b433d",
         "auto": true,
@@ -46,6 +130,26 @@ window.AI_FEED = {
         "readTime": 2,
         "hot": 94,
         "link": "https://www.qbitai.com/2026/12/514932.html"
+      },
+      {
+        "id": "re7c6f8f8df",
+        "auto": true,
+        "featured": false,
+        "cat": "research",
+        "date": "2026-12-04",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划",
+        "summary": "模型进入实验室的速度，正在追上它进入办公室的速度。 作者丨周蕾 编辑丨岑峰 12月4日，阶跃星辰宣布正式发起“阶跃科研助力计划”（StepThesis），即日起面向高校、科研院所及企业研究机构的科研人员开放申请，让前沿模型进入真实的实验场景、计算任务与科研课题，助力科研工作。入选者将获得包括阶跃专属模型 API 额度、阶跃开放生态合作资源、前沿能力优先内测等一系列资源支持，目前，该计划已在阶…",
+        "tags": [
+          "论文",
+          "算力",
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 10,
+        "hot": 94,
+        "link": "https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html"
       },
       {
         "id": "raf3c510648",
@@ -67,6 +171,25 @@ window.AI_FEED = {
         "link": "https://arxiv.org/abs/2612.04464"
       },
       {
+        "id": "r85363baac1",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-04",
+        "source": "arXiv cs.CL",
+        "lang": "en",
+        "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+        "summary": "arXiv:2612.04365v1 Announce Type: new \nAbstract: Synthetic data now supplies much of the instruction tuning of language models, and it is usually written by another language model with the goal of…",
+        "tags": [
+          "论文",
+          "融资",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 94,
+        "link": "https://arxiv.org/abs/2612.04365"
+      },
+      {
         "id": "rdbcfbc7348",
         "auto": true,
         "featured": false,
@@ -84,22 +207,22 @@ window.AI_FEED = {
         "link": "https://www.qbitai.com/2026/12/515018.html"
       },
       {
-        "id": "r2d54fd65b0",
+        "id": "rd4e1638215",
         "auto": true,
         "featured": false,
-        "cat": "model",
+        "cat": "industry",
         "date": "2026-12-04",
-        "source": "InfoQ 中文",
+        "source": "雷锋网",
         "lang": "zh",
-        "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
-        "summary": "点击查看原文> 谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+        "title": "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长",
+        "summary": "中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。 2026年12月4日，深圳 全球领先的消费电子、家用电器及未来科技盛会——柏林国际电子消费品展览会（IFA Berlin）今日在深圳举行媒体沟通会，聚焦中国在推动全球消费科技创新中日益重要的作用。会上回顾了IFA 2026的主要成果与行业发展动态，并探讨了中国科技企业拓展国际市场的…",
         "tags": [
-          "Agent",
+          "融资",
           "中文源"
         ],
-        "readTime": 2,
+        "readTime": 6,
         "hot": 92,
-        "link": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article"
+        "link": "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html"
       },
       {
         "id": "rfc6d176940",
@@ -120,63 +243,6 @@ window.AI_FEED = {
         "readTime": 2,
         "hot": 92,
         "link": "https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html"
-      },
-      {
-        "id": "rf3109f3923",
-        "auto": true,
-        "featured": false,
-        "cat": "chip",
-        "date": "2026-12-04",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "华为Mate X8开售即火爆，以全面进化诠释“华为史上最强大折叠”",
-        "summary": "12月4日，全新一代大折叠华为Mate X8迎来首销。全渠道同步开售之后，线上平台迅速售罄，线下门店客流云集、购机队伍有序排起，市场热度远超预期。从预约阶段持续攀升的关注度，到首销当日集中释放的抢购热潮，华为Mate X8延续大折叠系列一贯强劲的市场号召力，以“眼前一亮，大不一样”的全方位焕新体验，回应消费者对“史上最强大折叠”的热切期待。 这份高涨的市场反响，首先来自消费者对华为Mate…",
-        "tags": [
-          "融资",
-          "算力",
-          "国产",
-          "中文源"
-        ],
-        "readTime": 7,
-        "hot": 92,
-        "link": "https://www.leiphone.com/category/industrynews/kSA3EwyzOIoVrLlp.html"
-      },
-      {
-        "id": "r6f96fc685a",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-04",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "亚马逊云科技年度技术合作伙伴奖揭晓，中美AI数据厂商OceanBase、Snowflake分获区域奖",
-        "summary": "近日，在拉斯维加斯举行的亚马逊云科技re:Invent 2026 大会上，OceanBase 获得亚马逊云科技大中华区年度技术合作伙伴奖。该奖项旨在表彰合作伙伴依托亚马逊云科技降低成本、提升业务敏捷性以及加快业务创新的落地成果与商业化表现。奖项由亚马逊云科技专家小组基于严格的标准和第三方调研机构Canalys对申报数据进行审计评选而出。该奖项是对OceanBase 在亚马逊云科技Market…",
-        "tags": [
-          "政策",
-          "融资",
-          "国产",
-          "中文源"
-        ],
-        "readTime": 4,
-        "hot": 92,
-        "link": "https://www.leiphone.com/category/industrynews/ZSSWtlt2l4WenC2M.html"
-      },
-      {
-        "id": "rdc8c29809c",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-04",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-        "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://huggingface.co/blog/qwen4"
       },
       {
         "id": "rfd3b76d327",
@@ -237,6 +303,43 @@ window.AI_FEED = {
         "link": "https://arxiv.org/abs/2612.04538"
       },
       {
+        "id": "r08c0da4c29",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-04",
+        "source": "arXiv cs.CL",
+        "lang": "en",
+        "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+        "summary": "arXiv:2612.04520v1 Announce Type: new \nAbstract: Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks ins…",
+        "tags": [
+          "论文",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://arxiv.org/abs/2612.04520"
+      },
+      {
+        "id": "r1edff2fb7d",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-04",
+        "source": "arXiv cs.CL",
+        "lang": "en",
+        "title": "US Triage Bench: Models Answer the Question Asked and Miss the One That Matters",
+        "summary": "arXiv:2612.04587v1 Announce Type: new \nAbstract: In a 2026 KFF poll, 16% of U.S. adults said they had used an AI tool in the past year to help decide whether to see a doctor or seek medical care. T…",
+        "tags": [
+          "论文",
+          "政策",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://arxiv.org/abs/2612.04587"
+      },
+      {
         "id": "rfaf66f70d9",
         "auto": true,
         "featured": false,
@@ -289,24 +392,6 @@ window.AI_FEED = {
         "link": "https://www.qbitai.com/2026/12/514935.html"
       },
       {
-        "id": "rfa4912c240",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-04",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-        "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图 AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/12/514926.html"
-      },
-      {
         "id": "r0c1f077658",
         "auto": true,
         "featured": false,
@@ -341,60 +426,6 @@ window.AI_FEED = {
         "readTime": 2,
         "hot": 90,
         "link": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "rae6f3fbe8e",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-04",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-        "summary": "点击查看原文> 超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-        "tags": [
-          "国产",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r03f4307b01",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-04",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
-        "summary": "点击查看原文> 从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r197c6ee48b",
-        "auto": true,
-        "featured": false,
-        "cat": "chip",
-        "date": "2026-12-04",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
-        "summary": "点击查看原文> AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
-        "tags": [
-          "算力",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2?utm_source=rss&utm_medium=article"
       },
       {
         "id": "re1c8c06e73",
@@ -435,41 +466,21 @@ window.AI_FEED = {
         "link": "https://www.leiphone.com/category/industrynews/7mePMhvvl0QO4BL8.html"
       },
       {
-        "id": "r8bbcdeafae",
+        "id": "rf960ac4435",
         "auto": true,
         "featured": false,
-        "cat": "apply",
+        "cat": "model",
         "date": "2026-12-04",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "2026稀土掘金JueJinXLab 年度大会观众报名开启",
-        "summary": "聚焦「AI 带来的新生意」，2026JueJinXLab年度大会开放观众报名 2026 年 12 月 26 日（周六）09:00–17:00，2026JueJinXLab年度大会将在深圳举行。本届大会由稀土掘金主办，以「AI 带来的新生意」为主题，通过主论坛、四个分论坛、现场开放麦和 AI 作品展区，探讨 AI 如何让过去成本过高的产品与服务成为可能，以及开发者和小团队如何找到第一批愿意付费…",
+        "source": "Hugging Face",
+        "lang": "en",
+        "title": "Ash: a leading Physical AI model built for the edge",
+        "summary": "Ash: a leading Physical AI model built for the edge",
         "tags": [
-          "论文",
-          "融资",
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 5,
-        "hot": 90,
-        "link": "https://www.leiphone.com/category/industrynews/7fKwYk54it56GKvV.html"
-      },
-      {
-        "id": "r6fac9d9c89",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-04",
-        "source": "少数派",
-        "lang": "zh",
-        "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
-        "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文 派早报：微信适配液态玻璃和 iPhone Duo 等",
-        "tags": [
-          "中文源"
+          "英文源"
         ],
         "readTime": 2,
         "hot": 90,
-        "link": "https://sspai.com/post/119998"
+        "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
       },
       {
         "id": "r64b34f05aa",
@@ -510,6 +521,112 @@ window.AI_FEED = {
         "link": "https://arxiv.org/abs/2612.04420"
       },
       {
+        "id": "r7061dbe752",
+        "auto": true,
+        "featured": false,
+        "cat": "research",
+        "date": "2026-12-04",
+        "source": "arXiv cs.CL",
+        "lang": "en",
+        "title": "Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish",
+        "summary": "arXiv:2612.04461v1 Announce Type: new \nAbstract: In Natural Language Processing, linguistic variation is frequently treated as noise to be normalised rather than an inherent characteristic of langu…",
+        "tags": [
+          "论文",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arxiv.org/abs/2612.04461"
+      },
+      {
+        "id": "rb90e841433",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-04",
+        "source": "arXiv cs.CL",
+        "lang": "en",
+        "title": "Architectural Limits on Working Memory Make LLMs More Human-Like",
+        "summary": "arXiv:2612.04579v1 Announce Type: new \nAbstract: Large language models (LLMs) consistently outperform humans on tasks that strain working memory, a gap commonly attributed to their far larger worki…",
+        "tags": [
+          "论文",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arxiv.org/abs/2612.04579"
+      },
+      {
+        "id": "r44de8c8b50",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-04",
+        "source": "arXiv cs.CL",
+        "lang": "en",
+        "title": "Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models",
+        "summary": "arXiv:2612.04683v1 Announce Type: new \nAbstract: Looped language models reuse one block of layers several times per token, thus the usual way to give them more compute is running another loop. Unfo…",
+        "tags": [
+          "论文",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arxiv.org/abs/2612.04683"
+      },
+      {
+        "id": "rdc8c29809c",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-04",
+        "source": "Hugging Face",
+        "lang": "en",
+        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 86,
+        "link": "https://huggingface.co/blog/qwen4"
+      },
+      {
+        "id": "rfa4912c240",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-04",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+        "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图 AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+        "tags": [
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 84,
+        "link": "https://www.qbitai.com/2026/12/514926.html"
+      },
+      {
+        "id": "r6fac9d9c89",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-04",
+        "source": "少数派",
+        "lang": "zh",
+        "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+        "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文 派早报：微信适配液态玻璃和 iPhone Duo 等",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 84,
+        "link": "https://sspai.com/post/119998"
+      },
+      {
         "id": "rb8f7d84f71",
         "auto": true,
         "featured": false,
@@ -523,7 +640,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 92,
+        "hot": 86,
         "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
       },
       {
@@ -540,7 +657,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 92,
+        "hot": 86,
         "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
       },
       {
@@ -557,127 +674,8 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 90,
+        "hot": 84,
         "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
-      },
-      {
-        "id": "r00bd24fe2e",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-03",
-        "source": "MIT Tech Review AI",
-        "lang": "en",
-        "title": "Rethinking governance for AI at scale",
-        "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic si…",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
-      },
-      {
-        "id": "ra40379a975",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-03",
-        "source": "MIT Tech Review AI",
-        "lang": "en",
-        "title": "Building for two complementary modes of AI work",
-        "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common custo…",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
-      },
-      {
-        "id": "rf001a78783",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-03",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-        "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://huggingface.co/blog/allenai/molmo3"
-      },
-      {
-        "id": "r5d9df154ad",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-03",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-        "summary": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://huggingface.co/blog/qvac/visionpsy2-blog"
-      },
-      {
-        "id": "rae441a0a96",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-02",
-        "source": "少数派",
-        "lang": "zh",
-        "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
-        "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。查看全文",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 88,
-        "link": "https://sspai.com/post/119930"
-      },
-      {
-        "id": "re08b0de404",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-02",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-        "summary": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
-      },
-      {
-        "id": "r6063907588",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-02",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "Voice Code Bench joins the Open ASR Leaderboard",
-        "summary": "Voice Code Bench joins the Open ASR Leaderboard",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://huggingface.co/blog/voice-code-bench"
       }
     ]
   };
