@@ -2,13 +2,13 @@
    AI HUB · 自动更新数据（RSS 抓取产物）
    --------------------------------------------------------------------------
    ⚠ 本文件由 scripts/fetch_news.py 自动生成，请勿手工编辑。
-   抓取时间：2026-12-06 03:40
-   成功源：10 个    失败源：0 个    条目：36 条
+   抓取时间：2026-12-07 03:58
+   成功源：9 个    失败源：1 个    条目：36 条
    重新生成：python3 scripts/fetch_news.py
    ========================================================================== */
 
 window.AI_FEED = {
-    "updated": "2026-12-06 03:40",
+    "updated": "2026-12-07 03:58",
     "generator": "scripts/fetch_news.py",
     "sources": [
       "量子位",
@@ -19,11 +19,143 @@ window.AI_FEED = {
       "MIT Tech Review AI",
       "Hugging Face",
       "Ars Technica",
-      "arXiv cs.AI",
-      "arXiv cs.CL"
+      "arXiv cs.AI"
     ],
-    "failed": [],
+    "failed": [
+      {
+        "name": "arXiv cs.CL",
+        "error": "HTTPError: HTTP Error 403: Forbidden"
+      }
+    ],
     "items": [
+      {
+        "id": "rcf7d3dc60f",
+        "auto": true,
+        "featured": false,
+        "cat": "policy",
+        "date": "2026-12-07",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "德国汽车工人也要无薪加班了！奔驰员工同意延长工时，换本土工厂不关闭；腾讯取消对外部模型额度比例限制；法拉第未来被纳斯达克通知退市",
+        "summary": "要闻提示 1.德国汽车工人也要无薪加班了！奔驰员工同意延长工时，换取本土工厂不关闭 2.字节回应不蒸馏原因：最容易，但会带来长期问题 3.腾讯向员工致歉！取消对外部模型额度比例限制 4.贾跃亭的法拉第未来，被纳斯达克通知退市 5.金山软件：雷军、求伯君签订终止协议，解除一致行动投票权 6.桶装水告急，宗馥莉家族成员称娃哈哈集团“没人管” 7.470元时薪保不住了！大众要求德国员工在薪资福利上…",
+        "tags": [
+          "开源",
+          "政策",
+          "融资",
+          "中文源"
+        ],
+        "readTime": 12,
+        "hot": 95,
+        "link": "https://www.leiphone.com/category/zaobao/Igl6NDJ8WP7JOKqq.html"
+      },
+      {
+        "id": "r9bee6ba370",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-07",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了",
+        "summary": "点击查看原文> 用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "re9b0561a11",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-07",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "企业自建 AI 应用开发平台，有哪些绕不开的工程问题？",
+        "summary": "点击查看原文> 企业自建 AI 应用开发平台，有哪些绕不开的工程问题？",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/video/Evrd1AiElIereBNsSaNu?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r2f031f24f8",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-07",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了",
+        "summary": "点击查看原文> 让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了",
+        "tags": [
+          "多模态",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/GiFVJYtamrq1oowvsNA1?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "rdeeb15073e",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-07",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "从故障经验到可控进化：京东GOC Self-Evolving Agent 实践｜AICon北京",
+        "summary": "点击查看原文> 从故障经验到可控进化：京东GOC Self-Evolving Agent 实践｜AICon北京",
+        "tags": [
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/rI6Uw9Zo7girCUlV9aBX?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "rc4aedc7055",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-06",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+        "summary": "“让我们的笑容充满着青春的骄傲，让我们期待明天会更好……”当《明天会更好》的旋律在“奇迹之城”深圳的夜空响起，当舞台上下、屏幕内外亿万人的歌声汇聚成一股暖流，12月5日的这个夜晚，为“在一起，向未来”写下了一个温暖的注脚。 “十五五”开局之年，由中央广播电视总台与广东省人民政府联合主办，深圳市人民政府、央视频、总台广东总站共同承办的2026《鸿蒙星光盛典》重磅直播。在灯球点亮的璀璨夜色中，在…",
+        "tags": [
+          "开源",
+          "国产",
+          "中文源"
+        ],
+        "readTime": 12,
+        "hot": 94,
+        "link": "https://www.leiphone.com/category/industrynews/y0u59NAXvmIN6Ibz.html"
+      },
+      {
+        "id": "r00c1973968",
+        "auto": true,
+        "featured": false,
+        "cat": "opensrc",
+        "date": "2026-12-06",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+        "summary": "Agent框架也有苦涩的教训 MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+        "tags": [
+          "开源",
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.qbitai.com/2026/12/515599.html"
+      },
       {
         "id": "r9b96b6527c",
         "auto": true,
@@ -40,6 +172,41 @@ window.AI_FEED = {
         "readTime": 2,
         "hot": 92,
         "link": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r843632a63b",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-06",
+        "source": "少数派",
+        "lang": "zh",
+        "title": "派早报：特斯拉 FSD 在中国落地",
+        "summary": "特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 2026 年十大流行语 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+        "tags": [
+          "论文",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://sspai.com/post/120108"
+      },
+      {
+        "id": "rb9ec7b3a53",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-06",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+        "summary": "皮衣换成了夹克，没变的是面临的危机。 黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/12/515585.html"
       },
       {
         "id": "r2e2b06db19",
@@ -60,23 +227,6 @@ window.AI_FEED = {
         "link": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article"
       },
       {
-        "id": "rf01a5364ae",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-06",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
-        "summary": "点击查看原文> 大模型后训练：AReno 训推一体架构设计｜AICon北京",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article"
-      },
-      {
         "id": "r4f4975b3d9",
         "auto": true,
         "featured": false,
@@ -91,7 +241,7 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 92,
+        "hot": 86,
         "link": "https://www.qbitai.com/2026/12/515552.html"
       },
       {
@@ -109,27 +259,8 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 92,
+        "hot": 86,
         "link": "https://www.qbitai.com/2026/12/515539.html"
-      },
-      {
-        "id": "r02adf87644",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-05",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-        "summary": "MiniCPM5-15B-A2.5B，了解一下~ 刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-        "tags": [
-          "开源",
-          "国产",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://www.qbitai.com/2026/12/515458.html"
       },
       {
         "id": "r26d6cdcb86",
@@ -148,7 +279,7 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 90,
+        "hot": 84,
         "link": "https://www.qbitai.com/2026/12/515519.html"
       },
       {
@@ -165,77 +296,8 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 90,
+        "hot": 84,
         "link": "https://www.qbitai.com/2026/12/515507.html"
-      },
-      {
-        "id": "r6629fc52b5",
-        "auto": true,
-        "featured": false,
-        "cat": "research",
-        "date": "2026-12-05",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "最新研究：失眠怕不是缺维D了",
-        "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。 最新研究：失眠怕不是缺维D了",
-        "tags": [
-          "论文",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/12/515422.html"
-      },
-      {
-        "id": "ra8ed8da92f",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-05",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
-        "summary": "点击查看原文> 再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "raf5954c6a5",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-05",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
-        "summary": "点击查看原文> 连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r40014e5d72",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-05",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
-        "summary": "点击查看原文> 电商广告模型的生成式演进与后训练实践｜AICon北京",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article"
       },
       {
         "id": "r75004d1ed8",
@@ -296,43 +358,6 @@ window.AI_FEED = {
         "link": "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html"
       },
       {
-        "id": "rfc6d176940",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-04",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "MiniMax M4模型上架百度词元所",
-        "summary": "12月4日，MiniMax新模型M4已正式上线百度词元所模型市场。据了解，百度词元所已与MiniMax开展深度合作，开发者在词元所上接入原厂供应资源，享受可信、可靠的模型服务。 据MiniMax官方介绍，M4是一个拥有 2.74 万亿参数、单 Token 激活 660 亿参数、支持百万 Token 上下文的原生多模态模型。其在包括编程、专业知识、RSI、芯片设计、金融和商业、设计（3D 建模…",
-        "tags": [
-          "开源",
-          "算力",
-          "多模态",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 86,
-        "link": "https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html"
-      },
-      {
-        "id": "rdc8c29809c",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-04",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-        "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 86,
-        "link": "https://huggingface.co/blog/qwen4"
-      },
-      {
         "id": "re1c8c06e73",
         "auto": true,
         "featured": false,
@@ -349,43 +374,6 @@ window.AI_FEED = {
         "readTime": 2,
         "hot": 84,
         "link": "https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html"
-      },
-      {
-        "id": "r5487165253",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-04",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "首批嘉宾公布：GAIR 全球人工智能与机器人大会",
-        "summary": "2016 年，AlphaGo 落下第 37 手“神之一手”，深度神经网络从默默蓄力的实验室走向公众视野，也宣告了一个十年的开端。 而这条脉络背后的土壤离不开一群人的默默耕耘：图灵奖得主姚期智以“姚班”“智班”为中国 AI 培养了一代中坚力量，杨士强、俞勇们则以学科带头人与学术布道者的身份……在人才与生态层面为这场浪潮蓄好了水位。 这十年间，AI 从“下赢一盘棋”走到“看懂一张图”，从“说出一…",
-        "tags": [
-          "论文",
-          "算力",
-          "多模态",
-          "中文源"
-        ],
-        "readTime": 4,
-        "hot": 84,
-        "link": "https://www.leiphone.com/category/industrynews/7mePMhvvl0QO4BL8.html"
-      },
-      {
-        "id": "r6fac9d9c89",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-04",
-        "source": "少数派",
-        "lang": "zh",
-        "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
-        "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文 派早报：微信适配液态玻璃和 iPhone Duo 等",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://sspai.com/post/119998"
       },
       {
         "id": "rf960ac4435",
@@ -405,6 +393,40 @@ window.AI_FEED = {
         "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
       },
       {
+        "id": "rdc8c29809c",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-04",
+        "source": "Hugging Face",
+        "lang": "en",
+        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 80,
+        "link": "https://huggingface.co/blog/qwen4"
+      },
+      {
+        "id": "r6fac9d9c89",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-04",
+        "source": "少数派",
+        "lang": "zh",
+        "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+        "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文 派早报：微信适配液态玻璃和 iPhone Duo 等",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 78,
+        "link": "https://sspai.com/post/119998"
+      },
+      {
         "id": "rb8f7d84f71",
         "auto": true,
         "featured": false,
@@ -418,7 +440,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 86,
+        "hot": 80,
         "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
       },
       {
@@ -435,7 +457,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 86,
+        "hot": 80,
         "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
       },
       {
@@ -452,7 +474,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 84,
+        "hot": 78,
         "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
       },
       {
@@ -469,7 +491,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 84,
+        "hot": 78,
         "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
       },
       {
@@ -486,7 +508,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 84,
+        "hot": 78,
         "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
       },
       {
@@ -503,7 +525,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 84,
+        "hot": 78,
         "link": "https://huggingface.co/blog/allenai/molmo3"
       },
       {
@@ -520,25 +542,8 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 84,
+        "hot": 78,
         "link": "https://huggingface.co/blog/qvac/visionpsy2-blog"
-      },
-      {
-        "id": "rae441a0a96",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-02",
-        "source": "少数派",
-        "lang": "zh",
-        "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
-        "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。查看全文",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 82,
-        "link": "https://sspai.com/post/119930"
       },
       {
         "id": "re08b0de404",
