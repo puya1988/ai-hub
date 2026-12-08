@@ -2,13 +2,13 @@
    AI HUB · 自动更新数据（RSS 抓取产物）
    --------------------------------------------------------------------------
    ⚠ 本文件由 scripts/fetch_news.py 自动生成，请勿手工编辑。
-   抓取时间：2026-12-07 03:58
+   抓取时间：2026-12-08 07:59
    成功源：9 个    失败源：1 个    条目：36 条
    重新生成：python3 scripts/fetch_news.py
    ========================================================================== */
 
 window.AI_FEED = {
-    "updated": "2026-12-07 03:58",
+    "updated": "2026-12-08 07:59",
     "generator": "scripts/fetch_news.py",
     "sources": [
       "量子位",
@@ -29,149 +29,421 @@ window.AI_FEED = {
     ],
     "items": [
       {
-        "id": "rcf7d3dc60f",
+        "id": "rf6d593bc2e",
         "auto": true,
         "featured": false,
-        "cat": "policy",
-        "date": "2026-12-07",
+        "cat": "funding",
+        "date": "2026-12-08",
         "source": "雷锋网",
         "lang": "zh",
-        "title": "德国汽车工人也要无薪加班了！奔驰员工同意延长工时，换本土工厂不关闭；腾讯取消对外部模型额度比例限制；法拉第未来被纳斯达克通知退市",
-        "summary": "要闻提示 1.德国汽车工人也要无薪加班了！奔驰员工同意延长工时，换取本土工厂不关闭 2.字节回应不蒸馏原因：最容易，但会带来长期问题 3.腾讯向员工致歉！取消对外部模型额度比例限制 4.贾跃亭的法拉第未来，被纳斯达克通知退市 5.金山软件：雷军、求伯君签订终止协议，解除一致行动投票权 6.桶装水告急，宗馥莉家族成员称娃哈哈集团“没人管” 7.470元时薪保不住了！大众要求德国员工在薪资福利上…",
+        "title": "雷鸟创新完成数亿元 C 轮融资，全球出货量破 100 万台",
+        "summary": "雷峰网获悉，消费级 AR 品牌雷鸟创新（RayNeo）宣布完成由德礼高（DE RIGO）、广发信德、香江智景等机构共同投资的数亿元 C 轮融资，长飞基金、联通创新、金雨茂物、燕创资本、野草创投、鼎兴量子、英诺天使、容亿投资、TCL 等既有股东超额追投。目前，雷鸟创新已正式跻身全球科技独角兽行列。 此前，权威数据机构 Omdia 披露，截至 2026 年第三季度，雷鸟创新智能眼镜出货量突破 1…",
+        "tags": [
+          "融资",
+          "算力",
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 8,
+        "hot": 95,
+        "link": "https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html"
+      },
+      {
+        "id": "r9008811a30",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-08",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "曝质询黄仁勋的23名参议员，19人接受了Anthropic政治献金；特斯拉与SpaceX正式终止合并谈判；小米卢伟冰：手机价格还会继续上涨",
+        "summary": "要闻提示 1.质询黄仁勋的23名参议员，19人接受了Anthropic政治献金！有人收了156万元 2.小米卢伟冰：内存涨价远未结束，手机价格还会继续上涨 3.上一轮最高涨超500元！大疆 12 月中下旬或迎来第二波涨价，涉运动相机和无人机 4.MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT 5.张朝阳谈 AI 短…",
         "tags": [
           "开源",
+          "论文",
           "政策",
-          "融资",
           "中文源"
         ],
         "readTime": 12,
         "hot": 95,
-        "link": "https://www.leiphone.com/category/zaobao/Igl6NDJ8WP7JOKqq.html"
+        "link": "https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html"
       },
       {
-        "id": "r9bee6ba370",
+        "id": "r93434e76a7",
         "auto": true,
         "featured": false,
-        "cat": "apply",
-        "date": "2026-12-07",
-        "source": "InfoQ 中文",
+        "cat": "model",
+        "date": "2026-12-08",
+        "source": "量子位",
         "lang": "zh",
-        "title": "用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了",
-        "summary": "点击查看原文> 用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了",
+        "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+        "summary": "87美元搓出复杂3D大作 GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
         "tags": [
           "中文源"
         ],
         "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB?utm_source=rss&utm_medium=article"
+        "hot": 92,
+        "link": "https://www.qbitai.com/2026/12/515954.html"
       },
       {
-        "id": "re9b0561a11",
+        "id": "rf8a124650a",
         "auto": true,
         "featured": false,
-        "cat": "apply",
-        "date": "2026-12-07",
-        "source": "InfoQ 中文",
+        "cat": "model",
+        "date": "2026-12-08",
+        "source": "量子位",
         "lang": "zh",
-        "title": "企业自建 AI 应用开发平台，有哪些绕不开的工程问题？",
-        "summary": "点击查看原文> 企业自建 AI 应用开发平台，有哪些绕不开的工程问题？",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/video/Evrd1AiElIereBNsSaNu?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r2f031f24f8",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-07",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了",
-        "summary": "点击查看原文> 让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了",
+        "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+        "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
         "tags": [
           "多模态",
           "中文源"
         ],
         "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/GiFVJYtamrq1oowvsNA1?utm_source=rss&utm_medium=article"
+        "hot": 92,
+        "link": "https://www.qbitai.com/2026/12/515914.html"
       },
       {
-        "id": "rdeeb15073e",
+        "id": "r3b1ed419b2",
+        "auto": true,
+        "featured": false,
+        "cat": "opensrc",
+        "date": "2026-12-08",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
+        "summary": "点击查看原文> 亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
+        "tags": [
+          "开源",
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.infoq.cn/article/eMNgzOP0sk3s9ko8JONB?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r415dafa29d",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-08",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
+        "summary": "点击查看原文> Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
+        "tags": [
+          "开源",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.infoq.cn/article/bNUHmWs1JJWu6iAfz2wA?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r743de03b94",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-08",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "STEPX Neo 升级支持微信 A2A 能力：一句话让个人智能体给微信联系人发消息、打电话",
+        "summary": "12 月 8 日消息，阶跃终端旗下大模型原生智能体手机 STEPX Neo 正式支持微信 A2A 能力。经用户授权并确认后，个人智能体阶跃 Amoo 可以一句话向微信联系人发送消息、发起语音或视频通话。发布以来，STEPX Neo 保持高频升级，产品能力与生态边界持续拓展，作为 AI 时代智能体终端的进化样本，持续为用户带来更好的使用体验。 目前，微信、QQ 音乐、微信读书、WorkBudd…",
+        "tags": [
+          "Agent",
+          "多模态",
+          "国产",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html"
+      },
+      {
+        "id": "rc6f169324b",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-08",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "1688重启“B2B双11”商人节，多项采购优惠助力年终备货",
+        "summary": "12月8日，阿里巴巴旗下B2B平台1688宣布重启年度大促“商人节”。活动于12月8日预热，12月15日正式启动，12月16日至18日返场，主题为“好生意向全球，年终采购盛典”。 不同于面向消费者的购物节，商人节服务于批发、进货、找厂和定制等B2B采购需求，被称为“B2B行业的双11”。 活动期间，1688推出跨店每满200减20、单店满额包邮和店铺新客首单优惠三重叠加权益。其中，单店包邮门…",
+        "tags": [
+          "国产",
+          "中文源"
+        ],
+        "readTime": 5,
+        "hot": 92,
+        "link": "https://www.leiphone.com/category/industrynews/GZ2MfawU9AE2D8DR.html"
+      },
+      {
+        "id": "rdaa3e856e0",
+        "auto": true,
+        "featured": false,
+        "cat": "chip",
+        "date": "2026-12-08",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+        "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性” 当算力狂奔，谁来调度数据中心的”算电热冷”？",
+        "tags": [
+          "算力",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/12/515936.html"
+      },
+      {
+        "id": "r5da8f26431",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-08",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+        "summary": "45秒直出、70个全模态参考 阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+        "tags": [
+          "国产",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/12/515917.html"
+      },
+      {
+        "id": "r5188e44fb6",
+        "auto": true,
+        "featured": false,
+        "cat": "funding",
+        "date": "2026-12-08",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+        "summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作 比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+        "tags": [
+          "融资",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/12/515904.html"
+      },
+      {
+        "id": "r60f49923d5",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-08",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+        "summary": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/12/515899.html"
+      },
+      {
+        "id": "r3d3f1877ef",
+        "auto": true,
+        "featured": false,
+        "cat": "research",
+        "date": "2026-12-08",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+        "summary": "点击查看原文> AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+        "tags": [
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r8daa25f9f5",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-08",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
+        "summary": "点击查看原文> 从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
+        "tags": [
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/m8S12ZOpLQAYHG1LZ7wE?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r10fd28a071",
+        "auto": true,
+        "featured": false,
+        "cat": "chip",
+        "date": "2026-12-08",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
+        "summary": "点击查看原文> GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
+        "tags": [
+          "算力",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/lgTyMLzTRCiI008NNck2?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r02600d5f07",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-08",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京",
+        "summary": "点击查看原文> 面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/3vfJbjUisl7DJoz25DAI?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r917ce73b42",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-08",
+        "source": "Hugging Face",
+        "lang": "en",
+        "title": "Post-quantum SSH on the Hub",
+        "summary": "Post-quantum SSH on the Hub",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://huggingface.co/blog/ssh-post-quantum"
+      },
+      {
+        "id": "r6b766dd913",
         "auto": true,
         "featured": false,
         "cat": "apply",
         "date": "2026-12-07",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "从故障经验到可控进化：京东GOC Self-Evolving Agent 实践｜AICon北京",
-        "summary": "点击查看原文> 从故障经验到可控进化：京东GOC Self-Evolving Agent 实践｜AICon北京",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/rI6Uw9Zo7girCUlV9aBX?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "rc4aedc7055",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-06",
         "source": "雷锋网",
         "lang": "zh",
-        "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
-        "summary": "“让我们的笑容充满着青春的骄傲，让我们期待明天会更好……”当《明天会更好》的旋律在“奇迹之城”深圳的夜空响起，当舞台上下、屏幕内外亿万人的歌声汇聚成一股暖流，12月5日的这个夜晚，为“在一起，向未来”写下了一个温暖的注脚。 “十五五”开局之年，由中央广播电视总台与广东省人民政府联合主办，深圳市人民政府、央视频、总台广东总站共同承办的2026《鸿蒙星光盛典》重磅直播。在灯球点亮的璀璨夜色中，在…",
+        "title": "碳硅道统｜全维推演（14）‑生物—电子混合系统的六阶审计链条",
+        "summary": "副标题：八维问题域｜本体论、认识论、证据科学、工程实践、公共传播、社会文明、制度伦理与元方法论联动审计 本文完整继承《全维推演（13）》全部证据基线：E1观测事实、E2解释模型、E2-H待检验假说、E3开放思辨猜想，五级跨域迁移闸门、四级实验链条与3D-MIND全部个案审计结论。 《全维推演（13）》相关延伸思考材料仅作为内部思考归档资料，不对外公开发布。本文为独立挂载的元方法层，不替换、不…",
         "tags": [
           "开源",
-          "国产",
+          "论文",
+          "政策",
           "中文源"
         ],
         "readTime": 12,
-        "hot": 94,
-        "link": "https://www.leiphone.com/category/industrynews/y0u59NAXvmIN6Ibz.html"
+        "hot": 95,
+        "link": "https://www.leiphone.com/category/industrynews/euVpWmXAwfv7sBRO.html"
       },
       {
-        "id": "r00c1973968",
+        "id": "rd877174cbb",
         "auto": true,
         "featured": false,
-        "cat": "opensrc",
-        "date": "2026-12-06",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-        "summary": "Agent框架也有苦涩的教训 MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+        "cat": "apply",
+        "date": "2026-12-07",
+        "source": "MIT Tech Review AI",
+        "lang": "en",
+        "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank informati…",
         "tags": [
-          "开源",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+      },
+      {
+        "id": "r3f3d11d358",
+        "auto": true,
+        "featured": false,
+        "cat": "chip",
+        "date": "2026-12-07",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "AI芯片越做越大，先进封装怎么跟？",
+        "summary": "AI的快速发展，正在重新定义性能。过去，性能在很大程度上取决于算力，而算力的提升有赖于更快的晶体管、更多的晶体管和更先进的制程。但算力增加之后，如果内存不能及时把数据送给计算单元，再多的算力也很难用足。内存墙的问题再次凸显。 为了缓解内存墙，一个越来越常见的做法，是把采用不同工艺制造的计算芯粒、I/O芯粒和高带宽内存（HBM）放进同一个封装。计算与内存之间的距离缩短了，两者之间也能布置更多并…",
+        "tags": [
+          "论文",
+          "算力",
           "Agent",
           "中文源"
         ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://www.qbitai.com/2026/12/515599.html"
+        "readTime": 12,
+        "hot": 90,
+        "link": "https://www.leiphone.com/category/chips/noC9EZe4zc6a67mq.html"
       },
       {
-        "id": "r9b96b6527c",
+        "id": "r1098f54436",
         "auto": true,
         "featured": false,
-        "cat": "model",
-        "date": "2026-12-06",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
-        "summary": "点击查看原文> DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+        "cat": "funding",
+        "date": "2026-12-07",
+        "source": "Google AI Blog",
+        "lang": "en",
+        "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+        "summary": "Abstract intersecting boxes Join Google and Kaggle’s new AI Evaluation Intensive",
         "tags": [
-          "中文源"
+          "英文源"
         ],
         "readTime": 2,
-        "hot": 92,
-        "link": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article"
+        "hot": 90,
+        "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+      },
+      {
+        "id": "r8de8307ba2",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-07",
+        "source": "MIT Tech Review AI",
+        "lang": "en",
+        "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+        "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an…",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+      },
+      {
+        "id": "r4bc817c374",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-07",
+        "source": "Hugging Face",
+        "lang": "en",
+        "title": "Harness Adapters for All, Now!",
+        "summary": "Harness Adapters for All, Now!",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 84,
+        "link": "https://huggingface.co/blog/harness-adapters-for-all"
       },
       {
         "id": "r843632a63b",
@@ -188,209 +460,8 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 92,
+        "hot": 86,
         "link": "https://sspai.com/post/120108"
-      },
-      {
-        "id": "rb9ec7b3a53",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-06",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
-        "summary": "皮衣换成了夹克，没变的是面临的危机。 黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/12/515585.html"
-      },
-      {
-        "id": "r2e2b06db19",
-        "auto": true,
-        "featured": false,
-        "cat": "research",
-        "date": "2026-12-06",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
-        "summary": "点击查看原文> Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r4f4975b3d9",
-        "auto": true,
-        "featured": false,
-        "cat": "chip",
-        "date": "2026-12-05",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-        "summary": "循环放进编码器，真的更有用吗？ DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-        "tags": [
-          "算力",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 86,
-        "link": "https://www.qbitai.com/2026/12/515552.html"
-      },
-      {
-        "id": "r6d42355539",
-        "auto": true,
-        "featured": false,
-        "cat": "chip",
-        "date": "2026-12-05",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-        "summary": "Anthropic公开历代Claude训练底牌 Claude预训练loss曲线公开！烧掉的算力远低预期",
-        "tags": [
-          "算力",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 86,
-        "link": "https://www.qbitai.com/2026/12/515539.html"
-      },
-      {
-        "id": "r26d6cdcb86",
-        "auto": true,
-        "featured": false,
-        "cat": "research",
-        "date": "2026-12-05",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-        "summary": "1999年，Agent就得有记忆了 上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-        "tags": [
-          "论文",
-          "Agent",
-          "国产",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://www.qbitai.com/2026/12/515519.html"
-      },
-      {
-        "id": "rda908d1c15",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-05",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-        "summary": "两条技术路线，寻找四维空间的反例 刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://www.qbitai.com/2026/12/515507.html"
-      },
-      {
-        "id": "r75004d1ed8",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-04",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "AI Coding狂飙，离企业生产力还有多远？",
-        "summary": "“30多年前，谭浩强老师写了《C程序设计》，我打开DOS系统，从那个蓝色的工作界面开始了我的职业生涯。30多年过去，我做过软件行业，经历了多个时代的发展进化，一直走到今天——2026年，AI Coding真正爆发了。” 在12月2日阿里云“码上2027”大会上，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光谈到了AI Coding对软件行业带来的“质的变化”：AI Coding可突破人力7…",
-        "tags": [
-          "开源",
-          "算力",
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 11,
-        "hot": 90,
-        "link": "https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html"
-      },
-      {
-        "id": "re7c6f8f8df",
-        "auto": true,
-        "featured": false,
-        "cat": "research",
-        "date": "2026-12-04",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划",
-        "summary": "模型进入实验室的速度，正在追上它进入办公室的速度。 作者丨周蕾 编辑丨岑峰 12月4日，阶跃星辰宣布正式发起“阶跃科研助力计划”（StepThesis），即日起面向高校、科研院所及企业研究机构的科研人员开放申请，让前沿模型进入真实的实验场景、计算任务与科研课题，助力科研工作。入选者将获得包括阶跃专属模型 API 额度、阶跃开放生态合作资源、前沿能力优先内测等一系列资源支持，目前，该计划已在阶…",
-        "tags": [
-          "论文",
-          "算力",
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 10,
-        "hot": 88,
-        "link": "https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html"
-      },
-      {
-        "id": "rd4e1638215",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-04",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长",
-        "summary": "中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。 2026年12月4日，深圳 全球领先的消费电子、家用电器及未来科技盛会——柏林国际电子消费品展览会（IFA Berlin）今日在深圳举行媒体沟通会，聚焦中国在推动全球消费科技创新中日益重要的作用。会上回顾了IFA 2026的主要成果与行业发展动态，并探讨了中国科技企业拓展国际市场的…",
-        "tags": [
-          "融资",
-          "中文源"
-        ],
-        "readTime": 6,
-        "hot": 86,
-        "link": "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html"
-      },
-      {
-        "id": "re1c8c06e73",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-04",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "即梦上线全新桌面客户端，提供一站式 AI 创作体验",
-        "summary": "12月3日，即梦AI正式上线全新桌面客户端，面向专业视频创作者，构建一站式AI创作工作台，提供大屏高清创作、工程化项目管理、多任务批量生成能力。 全新桌面端可联动飞书、百度网盘、ComfyUI、Blender等工具，支持操作电脑浏览器搜索灵感参考、批量执行任务，大幅降低复杂任务执行门槛。用户不仅可以一键导入本地素材，秒级呈现图片、视频和音频，也能将画布、生成流和工作室的新产物，以原始格式与质…",
-        "tags": [
-          "国产",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html"
-      },
-      {
-        "id": "rf960ac4435",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-04",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "Ash: a leading Physical AI model built for the edge",
-        "summary": "Ash: a leading Physical AI model built for the edge",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
       },
       {
         "id": "rdc8c29809c",
@@ -410,21 +481,21 @@ window.AI_FEED = {
         "link": "https://huggingface.co/blog/qwen4"
       },
       {
-        "id": "r6fac9d9c89",
+        "id": "rf960ac4435",
         "auto": true,
         "featured": false,
-        "cat": "apply",
+        "cat": "model",
         "date": "2026-12-04",
-        "source": "少数派",
-        "lang": "zh",
-        "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
-        "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文 派早报：微信适配液态玻璃和 iPhone Duo 等",
+        "source": "Hugging Face",
+        "lang": "en",
+        "title": "Ash: a leading Physical AI model built for the edge",
+        "summary": "Ash: a leading Physical AI model built for the edge",
         "tags": [
-          "中文源"
+          "英文源"
         ],
         "readTime": 2,
         "hot": 78,
-        "link": "https://sspai.com/post/119998"
+        "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
       },
       {
         "id": "rb8f7d84f71",
@@ -546,57 +617,6 @@ window.AI_FEED = {
         "link": "https://huggingface.co/blog/qvac/visionpsy2-blog"
       },
       {
-        "id": "re08b0de404",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-02",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-        "summary": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 78,
-        "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
-      },
-      {
-        "id": "r6063907588",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-02",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "Voice Code Bench joins the Open ASR Leaderboard",
-        "summary": "Voice Code Bench joins the Open ASR Leaderboard",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 78,
-        "link": "https://huggingface.co/blog/voice-code-bench"
-      },
-      {
-        "id": "r04331d53e8",
-        "auto": true,
-        "featured": false,
-        "cat": "research",
-        "date": "2026-12-01",
-        "source": "MIT Tech Review AI",
-        "lang": "en",
-        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-        "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which…",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 80,
-        "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
-      },
-      {
         "id": "r65abb579a3",
         "auto": true,
         "featured": false,
@@ -631,24 +651,6 @@ window.AI_FEED = {
         "readTime": 2,
         "hot": 78,
         "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
-      },
-      {
-        "id": "r626e45757f",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-01",
-        "source": "MIT Tech Review AI",
-        "lang": "en",
-        "title": "Raising the stakes for enterprise networks with AI modernization",
-        "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is…",
-        "tags": [
-          "Agent",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 78,
-        "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
       },
       {
         "id": "r88b6891b0f",
