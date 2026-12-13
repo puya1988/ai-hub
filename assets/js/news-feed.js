@@ -2,13 +2,13 @@
    AI HUB · 自动更新数据（RSS 抓取产物）
    --------------------------------------------------------------------------
    ⚠ 本文件由 scripts/fetch_news.py 自动生成，请勿手工编辑。
-   抓取时间：2026-12-12 12:07
-   成功源：9 个    失败源：1 个    条目：36 条
+   抓取时间：2026-12-13 09:53
+   成功源：8 个    失败源：2 个    条目：36 条
    重新生成：python3 scripts/fetch_news.py
    ========================================================================== */
 
 window.AI_FEED = {
-    "updated": "2026-12-12 12:07",
+    "updated": "2026-12-13 09:53",
     "generator": "scripts/fetch_news.py",
     "sources": [
       "量子位",
@@ -18,16 +18,173 @@ window.AI_FEED = {
       "Google AI Blog",
       "MIT Tech Review AI",
       "Hugging Face",
-      "Ars Technica",
-      "arXiv cs.AI"
+      "Ars Technica"
     ],
     "failed": [
+      {
+        "name": "arXiv cs.AI",
+        "error": "HTTPError: HTTP Error 403: Forbidden"
+      },
       {
         "name": "arXiv cs.CL",
         "error": "HTTPError: HTTP Error 403: Forbidden"
       }
     ],
     "items": [
+      {
+        "id": "r5969843040",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-13",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一",
+        "summary": "近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。 追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发。针对欧洲家庭普遍存在的长毛地毯深度清洁、复杂门槛越障等实际痛点，追觅扫地机围绕高速数字马达、仿生机械臂技术及仿生机械足越障等核心技术持续迭代，将前沿创新转化…",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 3,
+        "hot": 94,
+        "link": "https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html"
+      },
+      {
+        "id": "rc68ce250be",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-13",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一",
+        "summary": "近日，国际数据公司（IDC）发布的最新调研报告显示，2026年前三季度，追觅扫地机在欧洲市场出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。 欧洲是全球扫地机产业发展较为成熟的市场之一，当地消费者对产品的智能化水平、清洁能力及使用体验有着较高要求。近年来，追觅扫地机围绕高速数字马达、智能算法及仿生机械结构等核心技术持续创新，先后推出仿生机械臂、仿生机械足、蒸汽清洁等创新技…",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 94,
+        "link": "https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html"
+      },
+      {
+        "id": "rb9294bcda9",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-13",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "2026年前三季度，追觅扫地机销额出货量位居欧洲第一",
+        "summary": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。 欧洲是全球扫地机产业发展较为成熟的市场，也是全球主流品牌竞争最为激烈的市场之一。自进入欧洲市场以来，追觅扫地机通过持续的技术创新，逐步扩大欧洲市场份额，并在高端价格段建立优势。…",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html"
+      },
+      {
+        "id": "rf7d2f1db0b",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-13",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "追觅扫地机欧洲市场双第一，筑牢增长基本盘",
+        "summary": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。 欧洲是全球扫地机产业发展较为成熟的市场，也是全球主流品牌竞争最为激烈的市场之一。当地消费者对产品性能、品质及售后服务有着较高要求，企业能否在这一市场长期保持领先，很大程度上体现…",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 4,
+        "hot": 92,
+        "link": "https://www.leiphone.com/category/industrynews/UEnkLONcZJpQeLq7.html"
+      },
+      {
+        "id": "r75461df2c1",
+        "auto": true,
+        "featured": false,
+        "cat": "research",
+        "date": "2026-12-13",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "openJiuwen CoRSI 首发 FAST-Evolve：提出「三权分立」理念，刷新算法进化多项 SOTA",
+        "summary": "点击查看原文> openJiuwen CoRSI 首发 FAST-Evolve：提出「三权分立」理念，刷新算法进化多项 SOTA",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/My3VNkA7CfubpAhXgbKX?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r9086270de3",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-13",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
+        "summary": "点击查看原文> 用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "rbd0cde8fa4",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-13",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
+        "summary": "点击查看原文> CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "ra7cfe132f7",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-13",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
+        "summary": "点击查看原文> 机密计算赋能智能体可信的技术探索与实践｜AICon北京",
+        "tags": [
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r0c05237d0e",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-13",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
+        "summary": "点击查看原文> Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article"
+      },
       {
         "id": "rc3850c72dc",
         "auto": true,
@@ -47,67 +204,34 @@ window.AI_FEED = {
         "link": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article"
       },
       {
-        "id": "re184fac948",
+        "id": "r3033fd4f5a",
         "auto": true,
         "featured": false,
         "cat": "apply",
         "date": "2026-12-12",
-        "source": "InfoQ 中文",
+        "source": "雷锋网",
         "lang": "zh",
-        "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
-        "summary": "点击查看原文> 面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+        "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
+        "summary": "过去半年，AI办公赛道持续升温。雷峰网与多位业内人士交流市场竞争态势时，有一个玩家常被视为有力竞争者——金山办公。 今年7月，金山办公正式推出面向组织级场景的AI办公智能体WPS Comate。金山办公何以被视为有力竞争者？ 一方面，金山办公在办公领域已积累了政企与民企的客户基本盘；另一方面，在AI办公竞争逐渐转向企业上下文的过程中，WPS 365也有自己的优势：几乎每家企业都离不开文字处理…",
         "tags": [
+          "论文",
+          "政策",
           "Agent",
           "中文源"
         ],
-        "readTime": 2,
+        "readTime": 12,
         "hot": 90,
-        "link": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article"
+        "link": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html"
       },
       {
-        "id": "r0243bd01cc",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-12",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
-        "summary": "点击查看原文> 我看着没问题：评判 AI 输出，需要你自身具备知识基础",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "ra23405df60",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-12",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
-        "summary": "点击查看原文> 面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r4de868aba7",
+        "id": "rdb7612cbde",
         "auto": true,
         "featured": false,
         "cat": "research",
         "date": "2026-12-12",
         "source": "雷锋网",
         "lang": "zh",
-        "title": "打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”",
+        "title": "清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机",
         "summary": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。 12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-World Extreme Challenge”为主题，经过线上赛和线下预选赛选拔，共有来自全球的2…",
         "tags": [
           "论文",
@@ -117,7 +241,76 @@ window.AI_FEED = {
         ],
         "readTime": 8,
         "hot": 90,
-        "link": "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html"
+        "link": "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html"
+      },
+      {
+        "id": "rd8ae075aa4",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-12",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "Qwen-SVG离大谱，连声音都能Coding了",
+        "summary": "纯代码Coding出有声视频 Qwen-SVG离大谱，连声音都能Coding了",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 86,
+        "link": "https://www.qbitai.com/2026/12/516721.html"
+      },
+      {
+        "id": "r443d4e7493",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-12",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+        "summary": "机器人必须及时应对变化 通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 84,
+        "link": "https://www.qbitai.com/2026/12/516713.html"
+      },
+      {
+        "id": "r0fdfd204bc",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-12",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+        "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米” 听懂，正在成为端侧智能的“第一瓶颈”",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 84,
+        "link": "https://www.qbitai.com/2026/12/516705.html"
+      },
+      {
+        "id": "r638034366f",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-12",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+        "summary": "把自家生态整闭环了… 京东这个Personal Agent，已经进化到替我尽孝了",
+        "tags": [
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 84,
+        "link": "https://www.qbitai.com/2026/12/516677.html"
       },
       {
         "id": "rc3a5f887ef",
@@ -133,47 +326,8 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 90,
+        "hot": 84,
         "link": "https://sspai.com/post/120297"
-      },
-      {
-        "id": "r1f309783fb",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-11",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？",
-        "summary": "中国开源模型强到让对手警惕了么？ 作者丨高允毅 编辑丨岑 峰 开源 AI 圈 “自由下载”的时代，可能要在美国画上句号了。12月9日，美国国会提出一份议案《TRACE 法案》，以后在 Hugging Face、GitHub 这类平台下载“某些”开源 AI 模型，都要搞“实名制”了，如果违规，个人最高罚一万美元；平台把关不严，单次最高罚五万美元。 在这份题案里，“受中国政府支持的黑客” 被列为…",
-        "tags": [
-          "开源",
-          "论文",
-          "政策",
-          "中文源"
-        ],
-        "readTime": 12,
-        "hot": 95,
-        "link": "https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html"
-      },
-      {
-        "id": "r3041b7ac19",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-11",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "中国全彩 AR 突破微型化与量产瓶颈，雷鸟创新发布第四代彩色光学系统",
-        "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。全新「萤火光引擎 2.0」将全彩光机体积压缩至 0.15 cm³，成为全球最小量产全彩 MicroLED 光引擎；配套的「蓝湖光波导 DUV」则将半导体制造中的深紫外光刻与干法刻蚀工艺引入光波导制造，在显示效果与镜片通透性方面实现进一步突破。第四代彩色光学系统由此在核心器件…",
-        "tags": [
-          "算力",
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 10,
-        "hot": 94,
-        "link": "https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html"
       },
       {
         "id": "r8df9ccdeae",
@@ -190,7 +344,7 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 92,
+        "hot": 86,
         "link": "https://www.qbitai.com/2026/12/516661.html"
       },
       {
@@ -208,186 +362,8 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 90,
+        "hot": 84,
         "link": "https://www.qbitai.com/2026/12/516571.html"
-      },
-      {
-        "id": "r70f580dfcc",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-11",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
-        "summary": "点击查看原文> AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r5660fbf121",
-        "auto": true,
-        "featured": false,
-        "cat": "research",
-        "date": "2026-12-11",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
-        "summary": "点击查看原文> 业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "re73e1d5576",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-11",
-        "source": "MIT Tech Review AI",
-        "lang": "en",
-        "title": "Why dim software factories are the way forward",
-        "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were build…",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
-      },
-      {
-        "id": "r58dc6fb268",
-        "auto": true,
-        "featured": false,
-        "cat": "research",
-        "date": "2026-12-11",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM",
-        "summary": "RSI 的关键，在于找到模型与 Harness 最优配对 作者丨高允毅 编辑丨岑 峰 大家都在追求更强的模型，更强的 Harness，但当两者各自迭代升级却不匹配，这正是 Agent 进化史上的最大“内耗”。比如，模型习惯调用工具时，输出 XML 格式，但进化后的 Harness 却只接受 JSON 格式，那会导致任务失败；或者 Harness 新增了“上下文管理工具”，大模型还没学会，效率…",
-        "tags": [
-          "论文",
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 10,
-        "hot": 88,
-        "link": "https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html"
-      },
-      {
-        "id": "rb49cab97ec",
-        "auto": true,
-        "featured": false,
-        "cat": "policy",
-        "date": "2026-12-11",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一",
-        "summary": "当通用大模型的参数竞赛还在以\"万亿\"为单位刷新纪录时，一个只有27B参数的税务垂类模型，在CTA五科同题评测中拿到了综合第一。 具体来看，百望股份TAX Mind以647.25分、92.46%的得分率，领先Qwen4-Max、MiniMax-M4、DeepSeek-v4.1与GLM-5.4四款通用大模型，再次把\"参数规模≠专业能力\"这一命题摆到了台面上。 一场\"以小博大\"的同题评测 本次评测…",
-        "tags": [
-          "政策",
-          "算力",
-          "中文源"
-        ],
-        "readTime": 5,
-        "hot": 88,
-        "link": "https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html"
-      },
-      {
-        "id": "r954de8e801",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-11",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
-        "summary": "12月10日，小米AI眼镜Pro全新发布，搭载与蚂蚁集团共建的虹膜支付及城市伴游服务。 小米与蚂蚁集团围绕虹膜核身场景展开深度合作。用户在主动开通并授权后，可使用支持虹膜核验的“看一下支付”功能。在商家发起支付后，用户通过眼镜查看商家收款码、浏览商户与付款信息，并进行按键确认，系统完成虹膜核验后即可完成付款。 技术层面，蚂蚁集团提供泛终端虹膜AI核身解决方案，依托虹膜的唯一性、稳定性和防伪性…",
-        "tags": [
-          "Agent",
-          "多模态",
-          "中文源"
-        ],
-        "readTime": 4,
-        "hot": 86,
-        "link": "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html"
-      },
-      {
-        "id": "rc36a4e7162",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-11",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-        "summary": "“部分前沿研究能力超出预期” MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-        "tags": [
-          "论文",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://www.qbitai.com/2026/12/516558.html"
-      },
-      {
-        "id": "r22b9f6f82b",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-11",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-        "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》 网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://www.qbitai.com/2026/12/516554.html"
-      },
-      {
-        "id": "rb53bf76996",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-11",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-        "summary": "攻坚整机推理、端云协同与内生安全三道关 无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://www.qbitai.com/2026/12/516549.html"
-      },
-      {
-        "id": "r379f0cc1c8",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-11",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "刚刚，OpenAI被曝解散了数学团队",
-        "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！ 刚刚，OpenAI被曝解散了数学团队",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://www.qbitai.com/2026/12/516523.html"
       },
       {
         "id": "rd1c3188e2d",
@@ -405,6 +381,23 @@ window.AI_FEED = {
         "readTime": 2,
         "hot": 84,
         "link": "https://sspai.com/post/118462"
+      },
+      {
+        "id": "re73e1d5576",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-11",
+        "source": "MIT Tech Review AI",
+        "lang": "en",
+        "title": "Why dim software factories are the way forward",
+        "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were build…",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 84,
+        "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
       },
       {
         "id": "r0ef8410cb5",
@@ -439,24 +432,6 @@ window.AI_FEED = {
         "readTime": 2,
         "hot": 84,
         "link": "https://huggingface.co/blog/hf-s3ream"
-      },
-      {
-        "id": "r48a4fb4359",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-10",
-        "source": "少数派",
-        "lang": "zh",
-        "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
-        "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文",
-        "tags": [
-          "国产",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 88,
-        "link": "https://sspai.com/post/120288"
       },
       {
         "id": "r77a1174906",
@@ -561,6 +536,24 @@ window.AI_FEED = {
         "link": "https://huggingface.co/blog/allenai/google-cloud-neurips"
       },
       {
+        "id": "r48a4fb4359",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-10",
+        "source": "少数派",
+        "lang": "zh",
+        "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+        "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文",
+        "tags": [
+          "国产",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 82,
+        "link": "https://sspai.com/post/120288"
+      },
+      {
         "id": "r76b3c222b6",
         "auto": true,
         "featured": false,
@@ -575,7 +568,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 84,
+        "hot": 78,
         "link": "https://huggingface.co/blog/qvac/transcribepsy2"
       },
       {
@@ -592,7 +585,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 84,
+        "hot": 78,
         "link": "https://huggingface.co/blog/phonon-15-languages"
       },
       {
@@ -611,7 +604,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 88,
+        "hot": 82,
         "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
       },
       {
@@ -628,7 +621,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 86,
+        "hot": 80,
         "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
       },
       {
@@ -645,7 +638,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 86,
+        "hot": 80,
         "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
       },
       {
@@ -663,7 +656,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 84,
+        "hot": 78,
         "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
       }
     ]
