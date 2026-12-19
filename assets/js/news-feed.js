@@ -2,13 +2,13 @@
    AI HUB · 自动更新数据（RSS 抓取产物）
    --------------------------------------------------------------------------
    ⚠ 本文件由 scripts/fetch_news.py 自动生成，请勿手工编辑。
-   抓取时间：2026-12-18 01:55
+   抓取时间：2026-12-19 01:52
    成功源：10 个    失败源：0 个    条目：36 条
    重新生成：python3 scripts/fetch_news.py
    ========================================================================== */
 
 window.AI_FEED = {
-    "updated": "2026-12-18 01:55",
+    "updated": "2026-12-19 01:52",
     "generator": "scripts/fetch_news.py",
     "sources": [
       "量子位",
@@ -25,6 +25,517 @@ window.AI_FEED = {
     "failed": [],
     "items": [
       {
+        "id": "rcfb3822e3d",
+        "auto": true,
+        "featured": false,
+        "cat": "policy",
+        "date": "2026-12-18",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
+        "summary": "要闻提示 1.特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片 2.欧盟对字节TikTok罚款137亿元，TikTok指决定基于政治原因并将上诉 3.知名酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元 4.长安汽车：暂缓阿维塔10%股权转让 5.泡泡玛特旗下IP星星人成为春晚官方吉祥物 6.美国四州联合起诉中美AI巨头，DeepSeek、阿里、月之暗面、智谱被列…",
+        "tags": [
+          "论文",
+          "政策",
+          "融资",
+          "中文源"
+        ],
+        "readTime": 12,
+        "hot": 95,
+        "link": "https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html"
+      },
+      {
+        "id": "r4ccc967388",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-18",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系",
+        "summary": "要闻提示 1.60万保时捷报价13万无人买！网友：这些豪车买得起养不起 2.新国标充电宝卖到四百多元，涨价60元到100元！网友：充电宝成了“年抛” 3.豆包App图标更新！网友：豆包已整容 4.海底捞CEO张勇任新职，年薪1000万元 5.字节跳动CEO梁汝波：高性能算力目前几乎全给大语言模型 6.研发投入不足3亿不如猪企？宇树回应用35亿闲置募集资金“理财” 7.曝黄仁勋承认与更多女性发…",
+        "tags": [
+          "论文",
+          "政策",
+          "融资",
+          "中文源"
+        ],
+        "readTime": 12,
+        "hot": 94,
+        "link": "https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html"
+      },
+      {
+        "id": "r98476a9a35",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-18",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人",
+        "summary": "从高德到腾讯，一位深耕地图行业十余年的亲历者，如何用AI重绘世界地图。 作者丨李秋悦 编辑丨吴 彤 地图行业，早已越过了创业的黄金时代。谷歌、高德、腾讯等地图厂商用十几年乃至几十年积累的地理数据，对一家创业公司而言，如果继续沿用传统路径采集、生产和维护全球地图，无疑是一笔沉重投入。 2025年7月，张凡离开腾讯，与两位高德时期老同事创办云图知行。他们选择了一条反常规的路径：不再依赖大规模地面…",
+        "tags": [
+          "开源",
+          "论文",
+          "政策",
+          "中文源"
+        ],
+        "readTime": 12,
+        "hot": 94,
+        "link": "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html"
+      },
+      {
+        "id": "r5c834173f6",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-18",
+        "source": "Google AI Blog",
+        "lang": "en",
+        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+        "tags": [
+          "Agent",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 94,
+        "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      },
+      {
+        "id": "r350f96339b",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-18",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+        "summary": "大Bench理论是对的 刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.qbitai.com/2026/12/517972.html"
+      },
+      {
+        "id": "r1bd7d7529b",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-18",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "金山世游《鹅鸭杀》入选2026年度精选移动游戏案例",
+        "summary": "12月16日至20日，2026年度中国游戏产业年会在上海举行。作为本届年会的重要组成部分，2026年度游戏行业精选案例征集活动受到行业广泛关注。金山世游旗下社交推理手游《鹅鸭杀》成功入选“2026年度精选移动游戏”案例。 中国游戏产业年会由国家新闻出版署主管，中国音像与数字出版协会、上海市徐汇区人民政府主办，是国内游戏产业具有重要影响力的年度盛会。年度游戏行业精选案例征集活动面向全行业开展，…",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 3,
+        "hot": 92,
+        "link": "https://www.leiphone.com/category/industrynews/jL7CjkbSEcPxal1X.html"
+      },
+      {
+        "id": "r1a4390f9cb",
+        "auto": true,
+        "featured": false,
+        "cat": "chip",
+        "date": "2026-12-18",
+        "source": "Hugging Face",
+        "lang": "en",
+        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "tags": [
+          "算力",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+      },
+      {
+        "id": "r3b7e69beb9",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-18",
+        "source": "arXiv cs.AI",
+        "lang": "en",
+        "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+        "summary": "arXiv:2612.27331v1 Announce Type: new \nAbstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challe…",
+        "tags": [
+          "论文",
+          "Agent",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://arxiv.org/abs/2612.27331"
+      },
+      {
+        "id": "r453095e266",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-18",
+        "source": "arXiv cs.AI",
+        "lang": "en",
+        "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+        "summary": "arXiv:2612.27408v1 Announce Type: new \nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from…",
+        "tags": [
+          "论文",
+          "Agent",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://arxiv.org/abs/2612.27408"
+      },
+      {
+        "id": "r61005e7b47",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-18",
+        "source": "arXiv cs.AI",
+        "lang": "en",
+        "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+        "summary": "arXiv:2612.27429v1 Announce Type: new \nAbstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority att…",
+        "tags": [
+          "论文",
+          "政策",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://arxiv.org/abs/2612.27429"
+      },
+      {
+        "id": "rb316c7d969",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-18",
+        "source": "arXiv cs.CL",
+        "lang": "en",
+        "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+        "summary": "arXiv:2612.27322v1 Announce Type: new \nAbstract: Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While…",
+        "tags": [
+          "开源",
+          "论文",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://arxiv.org/abs/2612.27322"
+      },
+      {
+        "id": "r02172f858e",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-18",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+        "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/12/517984.html"
+      },
+      {
+        "id": "r28f9fe35ec",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-18",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+        "summary": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/12/517873.html"
+      },
+      {
+        "id": "rf3ee341ff1",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-18",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "对话陈安妮：搞破产了都要做仿生Agent",
+        "summary": "Livo要做仿生大脑。 对话陈安妮：搞破产了都要做仿生Agent",
+        "tags": [
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/12/517876.html"
+      },
+      {
+        "id": "ra1fcfb9e2c",
+        "auto": true,
+        "featured": false,
+        "cat": "chip",
+        "date": "2026-12-18",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+        "summary": "还是算力的问题 谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+        "tags": [
+          "算力",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/12/517864.html"
+      },
+      {
+        "id": "rac8135efbd",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-18",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
+        "summary": "点击查看原文> 49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r8c8ed438fd",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-18",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
+        "summary": "点击查看原文> Cloudflare 允许网站为 AI 代理提供搜索端点",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r8fbbaba7c1",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-18",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+        "summary": "点击查看原文> Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r71faca2a2b",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-18",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会",
+        "summary": "12 月 18 日，2026 火山引擎 FORCE 原动力大会 GenMedia 板块在上海世博中心举行。围绕 Seedance 视频生成模型及其创作生态，即梦、LibTV 专场的品牌方、内容团队与创作者与其他客户一并到场，覆盖影视制作、广告营销、电商短视频、游戏互动、汽车、机器人、教育、短剧出海等方向，分享 AI 进入真实生产链路的实践案例。 本次大会上，Seedance 展示了高动态画面…",
+        "tags": [
+          "论文",
+          "Agent",
+          "多模态",
+          "中文源"
+        ],
+        "readTime": 7,
+        "hot": 90,
+        "link": "https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html"
+      },
+      {
+        "id": "rf89cf10032",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-18",
+        "source": "雷锋网",
+        "lang": "zh",
+        "title": "食品界“奥斯卡”天猫金麦奖出炉 良品铺子、美心等拿下大奖",
+        "summary": "12月17日，食品界“奥斯卡”天猫金麦奖在杭州揭晓，伊利、雀巢、可口可乐、良品铺子、康师傅、海天、人头马、八马、剑南春、美心10个品牌拿下2026年度最佳影响力大奖。 当天，淘宝天猫食品生鲜行业召开商家大会，备战2027年度天猫年货节。“年货节是食品销售最旺的季节。”淘宝天猫食品生鲜行业总经理董云鹏在会上表示，平台资源将向好品质、好服务、好价格的商品倾斜，通过数据洞察，帮助商家发现细分赛道，…",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 5,
+        "hot": 90,
+        "link": "https://www.leiphone.com/category/industrynews/7nTcvssgtJAJqHyQ.html"
+      },
+      {
+        "id": "rca80d0b2a2",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-18",
+        "source": "arXiv cs.AI",
+        "lang": "en",
+        "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+        "summary": "arXiv:2612.27260v1 Announce Type: new \nAbstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirement…",
+        "tags": [
+          "论文",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arxiv.org/abs/2612.27260"
+      },
+      {
+        "id": "rce91b95fed",
+        "auto": true,
+        "featured": false,
+        "cat": "funding",
+        "date": "2026-12-18",
+        "source": "arXiv cs.AI",
+        "lang": "en",
+        "title": "Reliable Activation Steering under Sampling",
+        "summary": "arXiv:2612.27282v1 Announce Type: new \nAbstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic na…",
+        "tags": [
+          "论文",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arxiv.org/abs/2612.27282"
+      },
+      {
+        "id": "r99a7798562",
+        "auto": true,
+        "featured": false,
+        "cat": "research",
+        "date": "2026-12-18",
+        "source": "arXiv cs.AI",
+        "lang": "en",
+        "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+        "summary": "arXiv:2612.27320v1 Announce Type: new \nAbstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, n…",
+        "tags": [
+          "论文",
+          "Agent",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arxiv.org/abs/2612.27320"
+      },
+      {
+        "id": "rd789369c47",
+        "auto": true,
+        "featured": false,
+        "cat": "research",
+        "date": "2026-12-18",
+        "source": "arXiv cs.CL",
+        "lang": "en",
+        "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+        "summary": "arXiv:2612.27273v1 Announce Type: new \nAbstract: Unlike chunk-based Retrieval-Augmented Generation (RAG) methods which retrieve information only from text passages, graph-based RAG methods improve…",
+        "tags": [
+          "论文",
+          "政策",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arxiv.org/abs/2612.27273"
+      },
+      {
+        "id": "rc28452c638",
+        "auto": true,
+        "featured": false,
+        "cat": "research",
+        "date": "2026-12-18",
+        "source": "arXiv cs.CL",
+        "lang": "en",
+        "title": "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews",
+        "summary": "arXiv:2612.27329v1 Announce Type: new \nAbstract: Automatic survey generation is typically cast as multi-document summarization: each paper is compressed into a summary before writing, the relations…",
+        "tags": [
+          "论文",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arxiv.org/abs/2612.27329"
+      },
+      {
+        "id": "rf6c3ae4dcd",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-18",
+        "source": "arXiv cs.CL",
+        "lang": "en",
+        "title": "Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction",
+        "summary": "arXiv:2612.27409v1 Announce Type: new \nAbstract: Large language models (LLMs) can analyze textualized longitudinal electronic health records (EHRs), but their predictions are sensitive to the infor…",
+        "tags": [
+          "论文",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arxiv.org/abs/2612.27409"
+      },
+      {
+        "id": "ra125f74458",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-18",
+        "source": "arXiv cs.CL",
+        "lang": "en",
+        "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
+        "summary": "arXiv:2612.27474v1 Announce Type: new \nAbstract: Recent research has added another skill to the list of Large Language Model (LLM) capabilities: Weight-space programming (WSP). WSP describes the ac…",
+        "tags": [
+          "论文",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arxiv.org/abs/2612.27474"
+      },
+      {
+        "id": "r5c11e089fe",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-18",
+        "source": "arXiv cs.CL",
+        "lang": "en",
+        "title": "Keep or Fold? Routed Memory in a Small Speech Encoder, and Two Pitfalls of Small Architecture Comparisons",
+        "summary": "arXiv:2612.27501v1 Announce Type: new \nAbstract: Routed memory lets a sequence layer decide, token by token, whether to keep a token in an exact key-value cache or fold it into a fixed-size recurre…",
+        "tags": [
+          "论文",
+          "算力",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arxiv.org/abs/2612.27501"
+      },
+      {
         "id": "r9272deae60",
         "auto": true,
         "featured": false,
@@ -38,68 +549,43 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 92,
+        "hot": 86,
         "link": "https://sspai.com/post/120954"
       },
       {
-        "id": "r415d107a40",
-        "auto": true,
-        "featured": false,
-        "cat": "funding",
-        "date": "2026-12-17",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "多拿 1530 万不要，Character.AI 为什么不卖给孙割？",
-        "summary": "AI公司破产，用户数据正面临合规红线问题 作者丨高允毅 编辑丨岑 峰 在币圈总是“割人”的“孙割”孙宇晨，这一次被人挡在了门外。昨天，据路透社报道，曾经的硅谷 AI 明星、海外“AI 陪伴赛道”鼻祖 Character.AI 的破产拍卖终于尘埃落定。孙宇晨支持的 Blackrand 曾报出4000万美元的全场最高价，却被取消竞标资格。最终，Character.AI宁可少赚1530万美元，以2…",
-        "tags": [
-          "开源",
-          "论文",
-          "政策",
-          "中文源"
-        ],
-        "readTime": 12,
-        "hot": 95,
-        "link": "https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html"
-      },
-      {
-        "id": "r3d8bf6c3bb",
+        "id": "r161770af25",
         "auto": true,
         "featured": false,
         "cat": "model",
-        "date": "2026-12-17",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环",
-        "summary": "AlphaFold 3 等全原子共折叠模型的问世，看似解决了单姿态结构预测难题，但在真实的药物发现中，Apo锁定的隐蔽口袋、立体化学违规、错位的置信度打分以及“模式坍塌”，依然让实际的药物研发频频卡壳。 近日，北京智源人工智能研究院 OpenComplex 团队（OCXLabs）正式发布了开源、模块化药物设计引擎——OCDDE v0.1（OpenComplex Drug Design Eng…",
+        "date": "2026-12-18",
+        "source": "Hugging Face",
+        "lang": "en",
+        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "summary": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
         "tags": [
-          "开源",
-          "论文",
-          "算力",
-          "中文源"
+          "Agent",
+          "英文源"
         ],
-        "readTime": 12,
-        "hot": 95,
-        "link": "https://www.leiphone.com/category/ai/otCfu2JvONdaOPHE.html"
+        "readTime": 2,
+        "hot": 86,
+        "link": "https://huggingface.co/blog/qwen4-harness-adapters"
       },
       {
-        "id": "r8cd15fcbd4",
+        "id": "re43a58bb3a",
         "auto": true,
         "featured": false,
-        "cat": "chip",
-        "date": "2026-12-17",
+        "cat": "industry",
+        "date": "2026-12-18",
         "source": "量子位",
         "lang": "zh",
-        "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-        "summary": "国产算力生态迎来新变量 DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+        "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+        "summary": "还能兼容92号汽油 L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
         "tags": [
-          "开源",
-          "算力",
-          "国产",
           "中文源"
         ],
         "readTime": 2,
-        "hot": 94,
-        "link": "https://www.qbitai.com/2026/12/517805.html"
+        "hot": 84,
+        "link": "https://www.qbitai.com/2026/12/517852.html"
       },
       {
         "id": "r3d07babb0a",
@@ -116,105 +602,26 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 94,
+        "hot": 88,
         "link": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article"
       },
       {
-        "id": "r5b50670f1e",
+        "id": "re71f5169b3",
         "auto": true,
         "featured": false,
         "cat": "model",
         "date": "2026-12-17",
-        "source": "雷锋网",
+        "source": "少数派",
         "lang": "zh",
-        "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
-        "summary": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。 作者丨郑佳美 编辑丨岑 峰 刚刚，Anthropic 公开了一个很大胆的实验：他们把 1000 个 Agent 放进同一个任务环境，不给它们现成的协作平台，让它们自己建立一套团队管理系统。30 小时后，这支团队累计完成 36612 次数据库写入和 311734 次读取…",
+        "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+        "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。查看全文 派早报：Google 发布决策模型 Gemini Decision 2 等",
         "tags": [
-          "论文",
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 12,
-        "hot": 94,
-        "link": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html"
-      },
-      {
-        "id": "r806f4aa980",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-17",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "深圳让全球先见未来：一场 AI 硬件的 “提前上映”",
-        "summary": "12 月的深圳湾，海风里已经有了 CES 的味道。 12 月 14 日，首届 PULSE 2026 国际 AI 硬件科技大秀在深圳湾 BASE 数字艺术中心开场。距 CES 2027 开幕不到一个月，20 余款 AI 硬件选择在这里先亮一次相：人形机器人、灵巧手、智能戒指、智能运动眼镜、智能水翼船、脑机交互设备…… 几乎覆盖了 AI 进入生活的每一条路径。 本届 PULSE 由 BrandF…",
-        "tags": [
-          "论文",
-          "融资",
-          "算力",
-          "中文源"
-        ],
-        "readTime": 12,
-        "hot": 94,
-        "link": "https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html"
-      },
-      {
-        "id": "rbb6d85238e",
-        "auto": true,
-        "featured": false,
-        "cat": "research",
-        "date": "2026-12-17",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-        "summary": "24小时AI自主科研系统，完全开源 还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-        "tags": [
-          "开源",
-          "论文",
+          "国产",
           "中文源"
         ],
         "readTime": 2,
-        "hot": 92,
-        "link": "https://www.qbitai.com/2026/12/517821.html"
-      },
-      {
-        "id": "r6e3865a75d",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-17",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "“芝麻找客”首批接入千问办公，为中小企业增加获客途径",
-        "summary": "近日，千问办公首批入驻应用正式官宣，蚂蚁集团旗下芝麻企业信用的toB智能拓客产品“芝麻找客”位列其中。此前，“芝麻找客”完成新一轮产品升级——基于海量企业信用数据、由AI驱动，为中小企业提供从寻找潜在客户到赢得订单全链路助力，把AI拓客能力直接带入中小企业的日常，专注服务中小企业订单增长场景。 目前，中小企业用户打开千问办公，在应用市场搜索“芝麻找客”即可使用。描述想要开拓的客户特征后，系统…",
-        "tags": [
-          "论文",
-          "政策",
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 8,
-        "hot": 92,
-        "link": "https://www.leiphone.com/category/industrynews/7ABgxe0PQ0dA9bRt.html"
-      },
-      {
-        "id": "r0207e80d2e",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-17",
-        "source": "雷锋网",
-        "lang": "zh",
-        "title": "如果AI能看懂你的身体，会发生什么？",
-        "summary": "你的身体，每天都在发生变化。 有些变化，照照镜子就能看见。比如新长出来的白发，眼角多出的细纹。 还有一些，却要放大几十倍，或是将相隔数月的医学影像放在一起，才能看清。 如果AI能够帮助我们发现这些细节，会发生什么？ 近日，德适科技发布了人体世界模型 iMed-6 Horus。 它能够基于影像追踪人体内部的立体结构，对比数月间的细微变化，还能在一张超过8亿像素的病理切片中，寻找疾病的线索。 同…",
-        "tags": [
-          "论文",
-          "多模态",
-          "中文源"
-        ],
-        "readTime": 9,
-        "hot": 92,
-        "link": "https://www.leiphone.com/category/industrynews/87EDYCPksxaUfpnm.html"
+        "hot": 88,
+        "link": "https://sspai.com/post/120876"
       },
       {
         "id": "r07ee648e49",
@@ -230,135 +637,8 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 92,
+        "hot": 86,
         "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
-      },
-      {
-        "id": "rb4cac73f9b",
-        "auto": true,
-        "featured": false,
-        "cat": "chip",
-        "date": "2026-12-17",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "summary": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "tags": [
-          "算力",
-          "Agent",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
-      },
-      {
-        "id": "r45a5365c24",
-        "auto": true,
-        "featured": false,
-        "cat": "funding",
-        "date": "2026-12-17",
-        "source": "arXiv cs.AI",
-        "lang": "en",
-        "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-        "summary": "arXiv:2612.25198v1 Announce Type: new \nAbstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. Paper…",
-        "tags": [
-          "论文",
-          "政策",
-          "融资",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://arxiv.org/abs/2612.25198"
-      },
-      {
-        "id": "r84a106b28a",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-17",
-        "source": "arXiv cs.CL",
-        "lang": "en",
-        "title": "CulTURLU: Learning Turkish Culture, Keeping General Skills",
-        "summary": "arXiv:2612.25428v1 Announce Type: new \nAbstract: Open language models are trained mostly on English text and often give fluent but incorrect answers about the culture of less-represented languages…",
-        "tags": [
-          "论文",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://arxiv.org/abs/2612.25428"
-      },
-      {
-        "id": "raa2d9fee4c",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-17",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-        "summary": "跨本体跨任务零样本泛化 推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-        "tags": [
-          "国产",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/12/517829.html"
-      },
-      {
-        "id": "r31ffdf9a9a",
-        "auto": true,
-        "featured": false,
-        "cat": "chip",
-        "date": "2026-12-17",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-        "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地 迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-        "tags": [
-          "算力",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/12/517786.html"
-      },
-      {
-        "id": "ra3a2278a7d",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-17",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "AIROB消费级四足机器人Brio首次公开亮相",
-        "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相 AIROB消费级四足机器人Brio首次公开亮相",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/12/517780.html"
-      },
-      {
-        "id": "r7e49667bf3",
-        "auto": true,
-        "featured": false,
-        "cat": "research",
-        "date": "2026-12-17",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-        "summary": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/12/517765.html"
       },
       {
         "id": "r6b9034aba5",
@@ -375,7 +655,7 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 90,
+        "hot": 84,
         "link": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article"
       },
       {
@@ -392,294 +672,8 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 90,
+        "hot": 84,
         "link": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "rd0dfea3ef5",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-17",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
-        "summary": "点击查看原文> 从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r1dcb8f2383",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-17",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
-        "summary": "点击查看原文> Agent 落地企业，火山引擎给出一揽子开箱即用方案",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/QGgUps2xT411uZzx7NtF?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r12de26cd39",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-17",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "从 AI 试点到销售实效：营收管理者视角下的 Expedition 2026 回顾 ｜ 技术趋势",
-        "summary": "点击查看原文> 从 AI 试点到销售实效：营收管理者视角下的 Expedition 2026 回顾 ｜ 技术趋势",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/hBYyEJ2TOZMX9muFJl6M?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r204b1b237a",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-17",
-        "source": "少数派",
-        "lang": "zh",
-        "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
-        "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。查看全文",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://sspai.com/post/120090"
-      },
-      {
-        "id": "rcb41aaf63f",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-17",
-        "source": "Google AI Blog",
-        "lang": "en",
-        "title": "Introducing EmbeddingGemma for Biomedicine",
-        "summary": "EmbeddingGemma for Biomedicine Introducing EmbeddingGemma for Biomedicine",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
-      },
-      {
-        "id": "r273672a25a",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-17",
-        "source": "Google AI Blog",
-        "lang": "en",
-        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-        "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
-      },
-      {
-        "id": "r15cb07f1e6",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-17",
-        "source": "Google AI Blog",
-        "lang": "en",
-        "title": "What artists taught us about creative tools in 2026",
-        "summary": "Scrolling collage of various artistic works",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
-      },
-      {
-        "id": "r19cd7ead0c",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-17",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "summary": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://huggingface.co/blog/allenai/molmo3-vllm"
-      },
-      {
-        "id": "r0c9b656bd3",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-17",
-        "source": "Hugging Face",
-        "lang": "en",
-        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-        "summary": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
-      },
-      {
-        "id": "r5e7b84abf2",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-17",
-        "source": "arXiv cs.AI",
-        "lang": "en",
-        "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-        "summary": "arXiv:2612.25152v1 Announce Type: new \nAbstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, partic…",
-        "tags": [
-          "论文",
-          "Agent",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://arxiv.org/abs/2612.25152"
-      },
-      {
-        "id": "ra3b36e7ee6",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-17",
-        "source": "arXiv cs.AI",
-        "lang": "en",
-        "title": "Calibrating Agentic LLMs for Clinical Prediction",
-        "summary": "arXiv:2612.25160v1 Announce Type: new \nAbstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily e…",
-        "tags": [
-          "论文",
-          "Agent",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://arxiv.org/abs/2612.25160"
-      },
-      {
-        "id": "r5e179131c9",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-17",
-        "source": "arXiv cs.AI",
-        "lang": "en",
-        "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-        "summary": "arXiv:2612.25177v1 Announce Type: new \nAbstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educatio…",
-        "tags": [
-          "论文",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://arxiv.org/abs/2612.25177"
-      },
-      {
-        "id": "rc25be2d9fd",
-        "auto": true,
-        "featured": false,
-        "cat": "research",
-        "date": "2026-12-17",
-        "source": "arXiv cs.AI",
-        "lang": "en",
-        "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-        "summary": "arXiv:2612.25217v1 Announce Type: new \nAbstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow…",
-        "tags": [
-          "论文",
-          "Agent",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://arxiv.org/abs/2612.25217"
-      },
-      {
-        "id": "rbb43790768",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-17",
-        "source": "arXiv cs.AI",
-        "lang": "en",
-        "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
-        "summary": "arXiv:2612.25247v1 Announce Type: new \nAbstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requi…",
-        "tags": [
-          "论文",
-          "Agent",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://arxiv.org/abs/2612.25247"
-      },
-      {
-        "id": "re5935c2d89",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-17",
-        "source": "arXiv cs.CL",
-        "lang": "en",
-        "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
-        "summary": "arXiv:2612.25259v1 Announce Type: new \nAbstract: RAG systems often verify citations only after retrieval and shortlisting have selected which passages will be tested. A verifier calibrated on rando…",
-        "tags": [
-          "论文",
-          "政策",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://arxiv.org/abs/2612.25259"
-      },
-      {
-        "id": "r11c7dc85ee",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-17",
-        "source": "arXiv cs.CL",
-        "lang": "en",
-        "title": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
-        "summary": "arXiv:2612.25438v1 Announce Type: new \nAbstract: A later-to-earlier accuracy ratio, termed the Drift Responsiveness Score (DRS) in this study, describes relative performance change, but does not di…",
-        "tags": [
-          "论文",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://arxiv.org/abs/2612.25438"
       }
     ]
   };
