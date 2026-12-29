@@ -2,13 +2,13 @@
    AI HUB · 自动更新数据（RSS 抓取产物）
    --------------------------------------------------------------------------
    ⚠ 本文件由 scripts/fetch_news.py 自动生成，请勿手工编辑。
-   抓取时间：2026-12-28 02:38
+   抓取时间：2026-12-29 04:32
    成功源：9 个    失败源：1 个    条目：36 条
    重新生成：python3 scripts/fetch_news.py
    ========================================================================== */
 
 window.AI_FEED = {
-    "updated": "2026-12-28 02:38",
+    "updated": "2026-12-29 04:32",
     "generator": "scripts/fetch_news.py",
     "sources": [
       "量子位",
@@ -29,6 +29,265 @@ window.AI_FEED = {
     ],
     "items": [
       {
+        "id": "rc80719ce00",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-29",
+        "source": "少数派",
+        "lang": "zh",
+        "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+        "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://sspai.com/post/121835"
+      },
+      {
+        "id": "rcfffbcf18e",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-29",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+        "summary": "点击查看原文> AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r068502d40d",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-29",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫",
+        "summary": "点击查看原文> 从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r97b8b7e658",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-29",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
+        "summary": "点击查看原文> 从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "ra7a552f1a2",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-29",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "3位工程师如何驾驭Agent军团？",
+        "summary": "点击查看原文> 3位工程师如何驾驭Agent军团？",
+        "tags": [
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/video/WDduD8NBBlpuBmmbf7EF?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r723cd20a72",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-28",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+        "summary": "巨头集体拉闸 突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.qbitai.com/2026/12/519945.html"
+      },
+      {
+        "id": "rd7e51b4b37",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-28",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+        "summary": "成本节省率最高达66.5% openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/12/519915.html"
+      },
+      {
+        "id": "r1c40f3ce42",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-28",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+        "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。 MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/12/519897.html"
+      },
+      {
+        "id": "rc6e4f7f26d",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-28",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "告别传统模式：生成式 AI 如何重构直播新生态？",
+        "summary": "点击查看原文> 告别传统模式：生成式 AI 如何重构直播新生态？",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/c8Fiq0xJpmtZWs2UCkb1?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r8b51943de8",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-28",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "2026企业级Agent实战案例精选",
+        "summary": "点击查看原文> 2026企业级Agent实战案例精选",
+        "tags": [
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/minibook/QgKJ4BSEBdAldeNJlXoP?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r130cbbff1c",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-28",
+        "source": "Google AI Blog",
+        "lang": "en",
+        "title": "6 ways to stick to your 2027 resolutions with Search",
+        "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+      },
+      {
+        "id": "rf515159cfd",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-28",
+        "source": "Ars Technica",
+        "lang": "en",
+        "title": "2026 was the year that AI changed security forever",
+        "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+      },
+      {
+        "id": "rb4e2465b38",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-28",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+        "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。 360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 86,
+        "link": "https://www.qbitai.com/2026/12/519893.html"
+      },
+      {
+        "id": "r2e5c91cb59",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-28",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+        "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+        "tags": [
+          "国产",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 84,
+        "link": "https://www.qbitai.com/2026/12/519889.html"
+      },
+      {
+        "id": "rbca57b45bd",
+        "auto": true,
+        "featured": false,
+        "cat": "research",
+        "date": "2026-12-28",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+        "summary": "6天时间，从弱BSD干到强BSD OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+        "tags": [
+          "论文",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 84,
+        "link": "https://www.qbitai.com/2026/12/519877.html"
+      },
+      {
         "id": "r2381a7ff59",
         "auto": true,
         "featured": false,
@@ -44,114 +303,8 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 94,
+        "hot": 88,
         "link": "https://sspai.com/post/121734"
-      },
-      {
-        "id": "r0ae7ab3f21",
-        "auto": true,
-        "featured": false,
-        "cat": "policy",
-        "date": "2026-12-27",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
-        "summary": "点击查看原文> Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "rd638e171c0",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-27",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-        "summary": "AI正式进入许愿创作时代 模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/12/519794.html"
-      },
-      {
-        "id": "r3736fdab1c",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-27",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-        "summary": "神经网络只是通向AGI的「脚手架」吗？ 237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/12/519778.html"
-      },
-      {
-        "id": "r9cc63ecf41",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-27",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
-        "summary": "点击查看原文> OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r0cfdd528b4",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-27",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
-        "summary": "点击查看原文> OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r7165dd7ad5",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-27",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
-        "summary": "点击查看原文> AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article"
       },
       {
         "id": "r086e468f9c",
@@ -167,133 +320,8 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 90,
+        "hot": 84,
         "link": "https://sspai.com/post/121442"
-      },
-      {
-        "id": "r8fe0c3b461",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-27",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-        "summary": "终极目标是亲手下架Claude Code 暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 86,
-        "link": "https://www.qbitai.com/2026/12/519770.html"
-      },
-      {
-        "id": "r0355999fe8",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-27",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "原来OpenAI找到了数学猜想的万能钥匙！",
-        "summary": "张量的欧几里得几何 原来OpenAI找到了数学猜想的万能钥匙！",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://www.qbitai.com/2026/12/519757.html"
-      },
-      {
-        "id": "r8affd0d039",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-26",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-        "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
-        "tags": [
-          "开源",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 88,
-        "link": "https://www.qbitai.com/2026/12/519715.html"
-      },
-      {
-        "id": "r52bb8d237d",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-26",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
-        "summary": "点击查看原文> 复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
-        "tags": [
-          "开源",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 86,
-        "link": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r64f8779ace",
-        "auto": true,
-        "featured": false,
-        "cat": "funding",
-        "date": "2026-12-26",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-        "summary": "一场AI之外的创业潮，已悄然展开 旧时代密码告危，量子计算创业投资已经抢起来了",
-        "tags": [
-          "融资",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://www.qbitai.com/2026/12/519737.html"
-      },
-      {
-        "id": "r7b04c61c64",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-26",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
-        "summary": "点击查看原文> AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r2491afdb51",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-25",
-        "source": "少数派",
-        "lang": "zh",
-        "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-        "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文",
-        "tags": [
-          "开源",
-          "国产",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://sspai.com/post/121513"
       },
       {
         "id": "re62b135e29",
@@ -311,23 +339,6 @@ window.AI_FEED = {
         "readTime": 2,
         "hot": 80,
         "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
-      },
-      {
-        "id": "r61f153431d",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-24",
-        "source": "少数派",
-        "lang": "zh",
-        "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-        "summary": "祝你能找到内心当中的平和与安宁。查看全文 震惊瘫坐之余，我们如何思考 AI「神迹」",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 78,
-        "link": "https://sspai.com/post/121024"
       },
       {
         "id": "r9edaa6f4ab",
@@ -395,7 +406,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 82,
+        "hot": 76,
         "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
       },
       {
@@ -412,7 +423,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 80,
+        "hot": 74,
         "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
       },
       {
@@ -429,7 +440,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 78,
+        "hot": 72,
         "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
       },
       {
@@ -447,7 +458,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 78,
+        "hot": 72,
         "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
       },
       {
@@ -604,23 +615,6 @@ window.AI_FEED = {
         "readTime": 2,
         "hot": 72,
         "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
-      },
-      {
-        "id": "r505236da0d",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-16",
-        "source": "Google AI Blog",
-        "lang": "en",
-        "title": "Advancing frontier cyber defense with Gemini Titanium",
-        "summary": "Gemini Titanium logo on a metallic blue background",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 74,
-        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
       },
       {
         "id": "r27e478c261",
