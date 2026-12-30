@@ -2,13 +2,13 @@
    AI HUB · 自动更新数据（RSS 抓取产物）
    --------------------------------------------------------------------------
    ⚠ 本文件由 scripts/fetch_news.py 自动生成，请勿手工编辑。
-   抓取时间：2026-12-29 04:32
+   抓取时间：2026-12-30 03:13
    成功源：9 个    失败源：1 个    条目：36 条
    重新生成：python3 scripts/fetch_news.py
    ========================================================================== */
 
 window.AI_FEED = {
-    "updated": "2026-12-29 04:32",
+    "updated": "2026-12-30 03:13",
     "generator": "scripts/fetch_news.py",
     "sources": [
       "量子位",
@@ -29,21 +29,180 @@ window.AI_FEED = {
     ],
     "items": [
       {
-        "id": "rc80719ce00",
+        "id": "r6da32957d7",
         "auto": true,
         "featured": false,
-        "cat": "apply",
-        "date": "2026-12-29",
-        "source": "少数派",
+        "cat": "model",
+        "date": "2026-12-30",
+        "source": "InfoQ 中文",
         "lang": "zh",
-        "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
-        "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文",
+        "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+        "summary": "点击查看原文> 还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
         "tags": [
           "中文源"
         ],
         "readTime": 2,
         "hot": 92,
-        "link": "https://sspai.com/post/121835"
+        "link": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r23ed826061",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-30",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+        "summary": "点击查看原文> 昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r1968d2330f",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-29",
+        "source": "Google AI Blog",
+        "lang": "en",
+        "title": "The latest AI news we announced in December 2026",
+        "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 94,
+        "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+      },
+      {
+        "id": "r8952448215",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-29",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+        "summary": "国产算力快速适配 视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+        "tags": [
+          "开源",
+          "算力",
+          "国产",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.qbitai.com/2026/12/520025.html"
+      },
+      {
+        "id": "r72a14a5916",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-29",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+        "summary": "教机器人新本领，只需三步 RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://www.qbitai.com/2026/12/519999.html"
+      },
+      {
+        "id": "r2119096591",
+        "auto": true,
+        "featured": false,
+        "cat": "policy",
+        "date": "2026-12-29",
+        "source": "少数派",
+        "lang": "zh",
+        "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+        "summary": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。查看全文 派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+        "tags": [
+          "政策",
+          "国产",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://sspai.com/post/121914"
+      },
+      {
+        "id": "ra7a86fe34c",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-29",
+        "source": "Google AI Blog",
+        "lang": "en",
+        "title": "60 of our biggest announcements in 2026",
+        "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+        "tags": [
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 92,
+        "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+      },
+      {
+        "id": "r2af4a3f621",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-29",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+        "summary": "OpenAI又把编程门槛打下来了！ 用iPhone直接开发App，OpenAI新功能把Mac省了",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.qbitai.com/2026/12/520014.html"
+      },
+      {
+        "id": "r638a0286a1",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-29",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
+        "summary": "点击查看原文> 从问数到自建 Agent，出海企业正在把主动权还给业务一线",
+        "tags": [
+          "Agent",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "r9222456432",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-12-29",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
+        "summary": "点击查看原文> 全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article"
       },
       {
         "id": "rcfffbcf18e",
@@ -80,125 +239,93 @@ window.AI_FEED = {
         "link": "https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz?utm_source=rss&utm_medium=article"
       },
       {
-        "id": "r97b8b7e658",
+        "id": "r5f30353211",
+        "auto": true,
+        "featured": false,
+        "cat": "opensrc",
+        "date": "2026-12-29",
+        "source": "少数派",
+        "lang": "zh",
+        "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+        "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://sspai.com/post/121846"
+      },
+      {
+        "id": "rc0a0a20eb0",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-29",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+        "summary": "“Agent一天，地上一年” DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+        "tags": [
+          "Agent",
+          "国产",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 86,
+        "link": "https://www.qbitai.com/2026/12/519988.html"
+      },
+      {
+        "id": "rc80719ce00",
         "auto": true,
         "featured": false,
         "cat": "apply",
         "date": "2026-12-29",
-        "source": "InfoQ 中文",
+        "source": "少数派",
         "lang": "zh",
-        "title": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
-        "summary": "点击查看原文> 从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
+        "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+        "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文",
         "tags": [
           "中文源"
         ],
         "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article"
+        "hot": 86,
+        "link": "https://sspai.com/post/121835"
       },
       {
-        "id": "ra7a552f1a2",
+        "id": "r98542d3230",
         "auto": true,
         "featured": false,
-        "cat": "industry",
-        "date": "2026-12-29",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "3位工程师如何驾驭Agent军团？",
-        "summary": "点击查看原文> 3位工程师如何驾驭Agent军团？",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/video/WDduD8NBBlpuBmmbf7EF?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r723cd20a72",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
+        "cat": "chip",
         "date": "2026-12-28",
         "source": "量子位",
         "lang": "zh",
-        "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-        "summary": "巨头集体拉闸 突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+        "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+        "summary": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
         "tags": [
+          "算力",
+          "国产",
           "中文源"
         ],
         "readTime": 2,
-        "hot": 92,
-        "link": "https://www.qbitai.com/2026/12/519945.html"
+        "hot": 86,
+        "link": "https://www.qbitai.com/2026/12/519961.html"
       },
       {
-        "id": "rd7e51b4b37",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-28",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-        "summary": "成本节省率最高达66.5% openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/12/519915.html"
-      },
-      {
-        "id": "r1c40f3ce42",
+        "id": "raead99c2e2",
         "auto": true,
         "featured": false,
         "cat": "industry",
         "date": "2026-12-28",
         "source": "量子位",
         "lang": "zh",
-        "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
-        "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。 MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+        "title": "刚刚，中国第一家年销百万的新势力诞生了",
+        "summary": "在慢行业里做确定的事 刚刚，中国第一家年销百万的新势力诞生了",
         "tags": [
           "中文源"
         ],
         "readTime": 2,
-        "hot": 90,
-        "link": "https://www.qbitai.com/2026/12/519897.html"
-      },
-      {
-        "id": "rc6e4f7f26d",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-28",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "告别传统模式：生成式 AI 如何重构直播新生态？",
-        "summary": "点击查看原文> 告别传统模式：生成式 AI 如何重构直播新生态？",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/c8Fiq0xJpmtZWs2UCkb1?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r8b51943de8",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-28",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "2026企业级Agent实战案例精选",
-        "summary": "点击查看原文> 2026企业级Agent实战案例精选",
-        "tags": [
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/minibook/QgKJ4BSEBdAldeNJlXoP?utm_source=rss&utm_medium=article"
+        "hot": 84,
+        "link": "https://www.qbitai.com/2026/12/519965.html"
       },
       {
         "id": "r130cbbff1c",
@@ -214,7 +341,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 90,
+        "hot": 84,
         "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
       },
       {
@@ -231,61 +358,8 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 90,
+        "hot": 84,
         "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
-      },
-      {
-        "id": "rb4e2465b38",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-28",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
-        "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。 360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 86,
-        "link": "https://www.qbitai.com/2026/12/519893.html"
-      },
-      {
-        "id": "r2e5c91cb59",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-28",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
-        "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
-        "tags": [
-          "国产",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://www.qbitai.com/2026/12/519889.html"
-      },
-      {
-        "id": "rbca57b45bd",
-        "auto": true,
-        "featured": false,
-        "cat": "research",
-        "date": "2026-12-28",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
-        "summary": "6天时间，从弱BSD干到强BSD OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
-        "tags": [
-          "论文",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://www.qbitai.com/2026/12/519877.html"
       },
       {
         "id": "r2381a7ff59",
@@ -305,23 +379,6 @@ window.AI_FEED = {
         "readTime": 2,
         "hot": 88,
         "link": "https://sspai.com/post/121734"
-      },
-      {
-        "id": "r086e468f9c",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-27",
-        "source": "少数派",
-        "lang": "zh",
-        "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
-        "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己查看全文",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://sspai.com/post/121442"
       },
       {
         "id": "re62b135e29",
@@ -389,7 +446,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 78,
+        "hot": 72,
         "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
       },
       {
@@ -532,40 +589,6 @@ window.AI_FEED = {
         "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
       },
       {
-        "id": "r273672a25a",
-        "auto": true,
-        "featured": false,
-        "cat": "apply",
-        "date": "2026-12-17",
-        "source": "Google AI Blog",
-        "lang": "en",
-        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-        "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 72,
-        "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
-      },
-      {
-        "id": "r15cb07f1e6",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-17",
-        "source": "Google AI Blog",
-        "lang": "en",
-        "title": "What artists taught us about creative tools in 2026",
-        "summary": "Scrolling collage of various artistic works",
-        "tags": [
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 72,
-        "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
-      },
-      {
         "id": "r19cd7ead0c",
         "auto": true,
         "featured": false,
@@ -632,24 +655,6 @@ window.AI_FEED = {
         "readTime": 2,
         "hot": 74,
         "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
-      },
-      {
-        "id": "r88b6891b0f",
-        "auto": true,
-        "featured": false,
-        "cat": "research",
-        "date": "2026-12-01",
-        "source": "Ars Technica",
-        "lang": "en",
-        "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-        "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-        "tags": [
-          "论文",
-          "英文源"
-        ],
-        "readTime": 2,
-        "hot": 72,
-        "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
       }
     ]
   };
