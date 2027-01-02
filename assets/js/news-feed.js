@@ -2,13 +2,13 @@
    AI HUB · 自动更新数据（RSS 抓取产物）
    --------------------------------------------------------------------------
    ⚠ 本文件由 scripts/fetch_news.py 自动生成，请勿手工编辑。
-   抓取时间：2027-01-01 03:29
+   抓取时间：2027-01-02 03:03
    成功源：9 个    失败源：1 个    条目：36 条
    重新生成：python3 scripts/fetch_news.py
    ========================================================================== */
 
 window.AI_FEED = {
-    "updated": "2027-01-01 03:29",
+    "updated": "2027-01-02 03:03",
     "generator": "scripts/fetch_news.py",
     "sources": [
       "量子位",
@@ -29,6 +29,40 @@ window.AI_FEED = {
     ],
     "items": [
       {
+        "id": "rb58bd782d3",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2027-01-02",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "AI 系统测试：新场景下的同源技术",
+        "summary": "点击查看原文> AI 系统测试：新场景下的同源技术",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S?utm_source=rss&utm_medium=article"
+      },
+      {
+        "id": "rb43cfa563c",
+        "auto": true,
+        "featured": false,
+        "cat": "opensrc",
+        "date": "2027-01-02",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+        "summary": "点击查看原文> Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 90,
+        "link": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article"
+      },
+      {
         "id": "r0e8d338251",
         "auto": true,
         "featured": false,
@@ -47,108 +81,21 @@ window.AI_FEED = {
         "link": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article"
       },
       {
-        "id": "rda08929e45",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-31",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-        "summary": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://www.qbitai.com/2026/12/520277.html"
-      },
-      {
-        "id": "r6bed3e09c7",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-31",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
-        "summary": "点击查看原文> Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r7f41e06460",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-31",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
-        "summary": "点击查看原文> 微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r5a65e799a6",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-31",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
-        "summary": "点击查看原文> Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 92,
-        "link": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "rc01cff5f66",
+        "id": "r0011bf5f3a",
         "auto": true,
         "featured": false,
         "cat": "industry",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "source": "InfoQ 中文",
         "lang": "zh",
-        "title": "一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相",
-        "summary": "点击查看原文> 一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相",
+        "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+        "summary": "点击查看原文> 2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
         "tags": [
           "中文源"
         ],
         "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&utm_medium=article"
-      },
-      {
-        "id": "r7f2e79d5e8",
-        "auto": true,
-        "featured": false,
-        "cat": "research",
-        "date": "2026-12-31",
-        "source": "InfoQ 中文",
-        "lang": "zh",
-        "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
-        "summary": "点击查看原文> Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
-        "tags": [
-          "论文",
-          "Agent",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 90,
-        "link": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article"
+        "hot": 84,
+        "link": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article"
       },
       {
         "id": "r4ae2fea8bf",
@@ -169,82 +116,47 @@ window.AI_FEED = {
         "link": "https://sspai.com/post/121983"
       },
       {
-        "id": "rc2e7e9c202",
+        "id": "rcc3d8e78c2",
+        "auto": true,
+        "featured": false,
+        "cat": "funding",
+        "date": "2026-12-31",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+        "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资 Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+        "tags": [
+          "融资",
+          "国产",
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 86,
+        "link": "https://www.qbitai.com/2026/12/520317.html"
+      },
+      {
+        "id": "r6bed3e09c7",
         "auto": true,
         "featured": false,
         "cat": "model",
         "date": "2026-12-31",
-        "source": "量子位",
+        "source": "InfoQ 中文",
         "lang": "zh",
-        "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-        "summary": "让前沿模型真正服务于生产 威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://www.qbitai.com/2026/12/520260.html"
-      },
-      {
-        "id": "rd7d54200b1",
-        "auto": true,
-        "featured": false,
-        "cat": "chip",
-        "date": "2026-12-30",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-        "summary": "10余款新品齐发，开发者突破100万 国产GPU高光时刻：这片晶圆，纯国产的！",
-        "tags": [
-          "算力",
-          "国产",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 86,
-        "link": "https://www.qbitai.com/2026/12/520127.html"
-      },
-      {
-        "id": "r3a6dcaf7b3",
-        "auto": true,
-        "featured": false,
-        "cat": "industry",
-        "date": "2026-12-30",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-        "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+        "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+        "summary": "点击查看原文> Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
         "tags": [
           "中文源"
         ],
         "readTime": 2,
         "hot": 86,
-        "link": "https://www.qbitai.com/2026/12/520116.html"
-      },
-      {
-        "id": "r99a69a8e8d",
-        "auto": true,
-        "featured": false,
-        "cat": "model",
-        "date": "2026-12-30",
-        "source": "量子位",
-        "lang": "zh",
-        "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-        "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0 高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-        "tags": [
-          "国产",
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 86,
-        "link": "https://www.qbitai.com/2026/12/520106.html"
+        "link": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article"
       },
       {
         "id": "r802f21578e",
         "auto": true,
         "featured": false,
         "cat": "industry",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "source": "Hugging Face",
         "lang": "en",
         "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
@@ -258,21 +170,106 @@ window.AI_FEED = {
         "link": "https://huggingface.co/blog/agentic-resource-discovery"
       },
       {
-        "id": "rc467379f15",
+        "id": "rfdbfb3f5cb",
         "auto": true,
         "featured": false,
-        "cat": "industry",
-        "date": "2026-12-30",
+        "cat": "model",
+        "date": "2026-12-31",
         "source": "量子位",
         "lang": "zh",
-        "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-        "summary": "鸡蛋大小，5毫米精度，30米测距不衰减 这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+        "title": "这年头具身大模型的就业面，属实有点广了啊…",
+        "summary": "模型能力用于新的行业作业任务 这年头具身大模型的就业面，属实有点广了啊…",
         "tags": [
           "中文源"
         ],
         "readTime": 2,
         "hot": 84,
-        "link": "https://www.qbitai.com/2026/12/520243.html"
+        "link": "https://www.qbitai.com/2026/12/520408.html"
+      },
+      {
+        "id": "r38739337d6",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-31",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+        "summary": "「我们真是一群弱智。」 亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 84,
+        "link": "https://www.qbitai.com/2026/12/520409.html"
+      },
+      {
+        "id": "r0972f5bac1",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-31",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+        "summary": "唐诗、宋词、元曲、明清小说、AI短剧。 马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 84,
+        "link": "https://www.qbitai.com/2026/12/520392.html"
+      },
+      {
+        "id": "r682ca23825",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-31",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "清华三兄弟：Skydive还需要更本质的创新",
+        "summary": "时空稀疏视觉大模型XeeAGI，面世了 清华三兄弟：Skydive还需要更本质的创新",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 84,
+        "link": "https://www.qbitai.com/2026/12/520348.html"
+      },
+      {
+        "id": "r9fa1ee6740",
+        "auto": true,
+        "featured": false,
+        "cat": "model",
+        "date": "2026-12-31",
+        "source": "量子位",
+        "lang": "zh",
+        "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+        "summary": "连10后都进命题组了 全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 84,
+        "link": "https://www.qbitai.com/2026/12/520322.html"
+      },
+      {
+        "id": "rc01cff5f66",
+        "auto": true,
+        "featured": false,
+        "cat": "industry",
+        "date": "2026-12-31",
+        "source": "InfoQ 中文",
+        "lang": "zh",
+        "title": "一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相",
+        "summary": "点击查看原文> 一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相",
+        "tags": [
+          "中文源"
+        ],
+        "readTime": 2,
+        "hot": 84,
+        "link": "https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&utm_medium=article"
       },
       {
         "id": "r1968d2330f",
@@ -288,7 +285,7 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 88,
+        "hot": 82,
         "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
       },
       {
@@ -307,7 +304,7 @@ window.AI_FEED = {
           "中文源"
         ],
         "readTime": 2,
-        "hot": 86,
+        "hot": 80,
         "link": "https://sspai.com/post/121914"
       },
       {
@@ -324,25 +321,8 @@ window.AI_FEED = {
           "英文源"
         ],
         "readTime": 2,
-        "hot": 86,
+        "hot": 80,
         "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
-      },
-      {
-        "id": "r5f30353211",
-        "auto": true,
-        "featured": false,
-        "cat": "opensrc",
-        "date": "2026-12-29",
-        "source": "少数派",
-        "lang": "zh",
-        "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
-        "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
-        "tags": [
-          "中文源"
-        ],
-        "readTime": 2,
-        "hot": 84,
-        "link": "https://sspai.com/post/121846"
       },
       {
         "id": "r130cbbff1c",
@@ -654,6 +634,24 @@ window.AI_FEED = {
         "readTime": 2,
         "hot": 68,
         "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+      },
+      {
+        "id": "r9bce85794d",
+        "auto": true,
+        "featured": false,
+        "cat": "apply",
+        "date": "2026-11-30",
+        "source": "Ars Technica",
+        "lang": "en",
+        "title": "Amazon takes another shot at productivity software, this time with AI agents",
+        "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+        "tags": [
+          "Agent",
+          "英文源"
+        ],
+        "readTime": 2,
+        "hot": 68,
+        "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
       }
     ]
   };
